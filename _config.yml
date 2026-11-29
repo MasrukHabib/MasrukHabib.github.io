@@ -37,6 +37,14 @@ defaults:
       lang: bn
       locale: bn_BD
       permalink: /bn/blog/:title/
+  # Bengali drafts (_drafts/bn/) preview the same way; drafts are never published
+  - scope:
+      path: "_drafts/bn"
+      type: posts
+    values:
+      lang: bn
+      locale: bn_BD
+      permalink: /bn/blog/:title/
   - scope:
       path: "blog"
     values:
