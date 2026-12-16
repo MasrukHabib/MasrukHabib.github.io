@@ -1,8 +1,8 @@
 ---
-title: "How Prompt Injection Lets a Stranger's Email Give Orders to Your AI"
+title: "Nobody Hacked the AI. They Just Asked It Nicely."
 category: LLMs
 tags: [Prompt Injection, AI Security, AI Agents, LLMs, Guardrails, OWASP]
-excerpt: "An AI assistant that reads your email also reads whatever strangers put in it, and it can't always tell a letter from an order. This post walks through how the trick works, what it did to Copilot, Gemini and Cline, and how to build an assistant that stays harmless even when it gets fooled. You can also attack one yourself."
+excerpt: "An AI assistant that reads your email also reads whatever strangers put in it, and it can't always tell a letter from an order. Taking advantage of that is called prompt injection. This post walks through how it works, what it did to Copilot, Gemini and Cline, and how to build an assistant that stays harmless even when it gets fooled. You can also attack one yourself."
 description: "A plain-language guide to prompt injection with animated figures and a lab you can play with. Covers direct and indirect attacks, why the SQL injection fix doesn't carry over, the EchoLeak, Gemini calendar and Cline incidents, how published defences do against attackers who adapt, and six layers of defence with tested Python code."
 image: https://images.unsplash.com/photo-1566125882500-87e10f726cdc?q=80&w=1600&auto=format&fit=crop
 image_alt: "A blank sheet of paper sliding out of a brown envelope"
