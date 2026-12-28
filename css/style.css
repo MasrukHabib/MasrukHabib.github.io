@@ -220,9 +220,9 @@ h1, h2, h3 { color: var(--text-primary); }
 .go:hover .ic { transform: translateX(3px); }
 .cell-wide { grid-column: span 2; display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; gap: 26px; }
 .cell-wide > div:first-child { display: flex; flex-direction: column; align-items: flex-start; }
-.flagship .num, .flagship .go { color: var(--accent); }
-.flagship .go { background: var(--accent-subtle); border-color: var(--border-accent); }
-.flagship .go:hover { background: rgba(245, 196, 81, 0.14); }
+.featured .num, .featured .go { color: var(--accent); }
+.featured .go { background: var(--accent-subtle); border-color: var(--border-accent); }
+.featured .go:hover { background: rgba(245, 196, 81, 0.14); }
 
 /* small product previews inside the wide project cells */
 .demo { display: flex; flex-direction: column; justify-content: center; gap: 8px; padding: 16px; border: 1px solid var(--border-subtle); border-radius: 10px; background: var(--bg-page); font-size: 0.9375rem; line-height: 1.4; color: var(--text-primary); }
@@ -305,6 +305,7 @@ a.pub:hover .pub-doi { color: var(--accent); }
    ============================================================ */
 @media (max-width: 1040px) {
   .grid, .post-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid { grid-auto-flow: dense; } /* a small cell fills the gap a wide one leaves */
   .grid-skills, .grid-notes { grid-template-columns: minmax(0, 1fr); }
   .cell-wide { grid-column: 1 / -1; }
   .certs { columns: 2; }
