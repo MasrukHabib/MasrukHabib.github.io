@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0b0b" />
+  <script>document.documentElement.classList.add("js")</script>
+  <script>try{if(localStorage.getItem("blog-lang")==="en")location.replace("/blog/"+location.search)}catch(e){}</script>
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>লেখালেখি | Masruk Habib</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="লেখালেখি" />
+<meta name="author" content="Masruk Habib" />
+<meta property="og:locale" content="bn_BD" />
+<meta name="description" content="LLM আর RAG নিয়ে গভীর আলোচনা, সহজ ভাষায় গবেষণার ব্যাখ্যা, আর প্রোডাক্ট ও ব্যবসা গড়ে তোলার বাস্তব অভিজ্ঞতা।" />
+<meta property="og:description" content="LLM আর RAG নিয়ে গভীর আলোচনা, সহজ ভাষায় গবেষণার ব্যাখ্যা, আর প্রোডাক্ট ও ব্যবসা গড়ে তোলার বাস্তব অভিজ্ঞতা।" />
+<link rel="canonical" href="https://masrukhabib.github.io/bn/blog/" />
+<meta property="og:url" content="https://masrukhabib.github.io/bn/blog/" />
+<meta property="og:site_name" content="Masruk Habib" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="লেখালেখি" />
+<meta name="twitter:site" content="@masruk_habib" />
+<meta name="twitter:creator" content="@masruk_habib" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Masruk Habib"},"description":"LLM আর RAG নিয়ে গভীর আলোচনা, সহজ ভাষায় গবেষণার ব্যাখ্যা, আর প্রোডাক্ট ও ব্যবসা গড়ে তোলার বাস্তব অভিজ্ঞতা।","headline":"লেখালেখি","url":"https://masrukhabib.github.io/bn/blog/"}</script>
+<!-- End Jekyll SEO tag -->
+
+  <link type="application/atom+xml" rel="alternate" href="https://masrukhabib.github.io/blog/feed.xml" title="Masruk Habib" />
+  <link rel="alternate" hreflang="en" href="https://masrukhabib.github.io/blog/" />
+  <link rel="alternate" hreflang="bn" href="https://masrukhabib.github.io/bn/blog/" />
+  <link rel="alternate" hreflang="x-default" href="https://masrukhabib.github.io/blog/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b0b0b'/%3E%3Crect x='1' y='1' width='62' height='62' rx='15' fill='none' stroke='%23f5c451' stroke-opacity='.55' stroke-width='2'/%3E%3Ctext x='29' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='800' text-anchor='middle' fill='%23f4f3f1'%3EM%3C/text%3E%3Ccircle cx='47' cy='40' r='4' fill='%23f5c451'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css?v=1798481154" />
+  <link rel="stylesheet" href="/css/blog.css?v=1798481154" />
+</head>
+<body>
+  <a class="skip-link" href="#main">মূল লেখায় যান</a>
+  
+  <header class="nav frame" id="nav">
+    <nav class="nav-inner" aria-label="Main">
+      <a href="/" class="logo"><img src="/assets/portrait.webp" alt="" width="696" height="697"><span>Masruk Habib</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/#about">পরিচিতি</a></li>
+        <li><a href="/#experience">অভিজ্ঞতা</a></li>
+        <li><a href="/#projects">প্রজেক্ট</a></li>
+        <li><a href="/#research">গবেষণা</a></li>
+        <li><a href="/bn/blog/" aria-current="page">লেখালেখি</a></li>
+      </ul>
+      <div class="nav-side">
+        <a class="nav-ext" href="https://github.com/MasrukHabib" target="_blank" rel="noopener">GitHub</a>
+        <a class="nav-ext" href="https://www.linkedin.com/in/masruk-habib" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="/#contact">যোগাযোগ</a>
+        <a href="/assets/cv/Masruk-Habib-Resume.pdf?v=01fc70a0" target="_blank" rel="noopener" class="btn btn-primary btn-sm">CV ডাউনলোড</a>
+      </div>
+      <div class="lang-switch" role="group" aria-label="ভাষা বেছে নিন">
+        <a href="/blog/" lang="en" hreflang="en" data-lang="en" aria-label="English">EN</a>
+        <span lang="bn" aria-current="true">বাংলা</span>
+      </div>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="মেনু" aria-expanded="false" aria-controls="nav-links">
+        <span class="nav-toggle-open"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span>
+        <span class="nav-toggle-close"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+      </button>
+    </nav>
+  </header>
+
+
+  <main id="main" class="frame">
+
+    <section class="hero hero-blog">
+      <div class="hero-copy">
+        <p class="eyebrow">লেখালেখি</p>
+        <h1 class="display blog-title">ল্যাবের খাতা থেকে</h1>
+        <p class="hero-lead">LLM আর RAG নিয়ে গভীর আলোচনা, সহজ ভাষায় গবেষণার ব্যাখ্যা, আর প্রোডাক্ট ও ব্যবসা গড়ে তোলার বাস্তব অভিজ্ঞতা।</p>
+        <div class="hero-actions">
+          <a href="/bn/blog/prompt-injection-explained/" class="btn btn-primary">সর্বশেষ লেখাটি পড়ুন</a>
+          <a href="#all-posts" class="btn">সব লেখা<svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt class="eyebrow">লেখা</dt><dd>৯</dd></div>
+          <div><dt class="eyebrow">বিষয়</dt><dd>৪</dd></div>
+          <div><dt class="eyebrow">ভাষা</dt><dd>২</dd></div>
+        </dl>
+      </div>
+      <div class="hero-art"><img src="/assets/portrait.webp" width="696" height="697" alt=""></div>
+    </section>
+    <section class="section band" id="featured">
+      <a href="/bn/blog/prompt-injection-explained/" class="post-featured">
+        <div class="post-media"><img src="https://images.unsplash.com/photo-1525338078858-d762b5e32f2c?q=80&w=1600&auto=format&fit=crop" alt="ছাউনি দেওয়া একটা বাজারের রাস্তায় দোকানের সামনে দাঁড়িয়ে আছে একটা সাদা রোবট অ্যাসিস্ট্যান্ট, পাশ দিয়ে মানুষ হেঁটে যাচ্ছে" onerror="this.parentNode.classList.add('img-dead')"></div>
+        <div class="post-body">
+          <p class="post-meta"><span class="tag tag-new">সর্বশেষ</span><span class="tag">LLM</span><span><time datetime="2026-12-16T00:00:00+06:00">১৬ ডিসেম্বর, ২০২৬</time> · ২৬ মিনিটের পড়া</span></p>
+          <h2>AI-কে কেউ হ্যাক করেনি, শুধু ভদ্রভাবে বলেছিল</h2>
+          <p>যে AI আপনার ইমেইল পড়ে, সে অচেনা মানুষের লেখাও পড়ে। কোনটা চিঠি আর কোনটা আদেশ, সেটা সে সব সময় ধরতে পারে না। এই ফাঁক কাজে লাগানোর নামই প্রম্পট ইনজেকশন। এটা কীভাবে কাজ করে, Copilot, Gemini আর Cline-এর বেলায় কী হয়েছিল, আর বোকা বনলেও ক্ষতি করতে...</p>
+          <span class="btn">পুরো লেখা পড়ুন<svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+        </div>
+      </a>
+    </section>
+
+    <section class="section" id="all-posts">
+      <div class="tile-head">
+        <span class="tile"><svg class="ic" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg></span>
+        <div>
+          <h2 class="section-title">সব লেখা</h2>
+          <p class="section-sub">বিষয় বেছে নিন, অথবা নির্দিষ্ট কিছু খুঁজুন।</p>
+        </div>
+      </div>
+      <div class="blog-tools">
+        <div class="filter-chips" id="filters" role="group" aria-label="বিষয় অনুযায়ী লেখা বাছাই করুন">
+          <button type="button" class="active" aria-pressed="true" data-f="all">সব</button>
+          <button type="button" aria-pressed="false" data-f="LLM">LLM</button>
+          <button type="button" aria-pressed="false" data-f="গবেষণা">গবেষণা</button>
+          <button type="button" aria-pressed="false" data-f="বিজনেস অ্যানালিটিক্স">বিজনেস অ্যানালিটিক্স</button>
+          <button type="button" aria-pressed="false" data-f="মেশিন লার্নিং">মেশিন লার্নিং</button>
+        </div>
+        <label class="blog-search"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input id="post-search" type="search" placeholder="লেখা খুঁজুন..." aria-label="লেখা খুঁজুন" /></label>
+      </div>
+
+      <div class="post-grid" id="post-grid">
+        <a href="/bn/blog/prompt-injection-explained/" class="post-card is-featured" data-cat="LLM">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1525338078858-d762b5e32f2c?q=80&w=1600&auto=format&fit=crop" alt="ছাউনি দেওয়া একটা বাজারের রাস্তায় দোকানের সামনে দাঁড়িয়ে আছে একটা সাদা রোবট অ্যাসিস্ট্যান্ট, পাশ দিয়ে মানুষ হেঁটে যাচ্ছে" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">LLM</span><span><time datetime="2026-12-16T00:00:00+06:00">১৬ ডিসেম্বর, ২০২৬</time> · ২৬ মিনিটের পড়া</span></p>
+          <h3>AI-কে কেউ হ্যাক করেনি, শুধু ভদ্রভাবে বলেছিল</h3>
+          <p>যে AI আপনার ইমেইল পড়ে, সে অচেনা মানুষের লেখাও পড়ে। কোনটা চিঠি আর কোনটা আদেশ, সেটা সে সব সময় ধরতে পারে না। এই ফাঁক কাজে লাগানোর নামই প্রম্পট...</p>
+        </a>
+
+        <a href="/bn/blog/model-context-protocol-explained/" class="post-card" data-cat="LLM">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=1600&auto=format&fit=crop" alt="একটি প্যাচ প্যানেলের নম্বর দেওয়া পোর্টে লাগানো নীল আর ধূসর নেটওয়ার্ক কেবল: প্রতিটি সংযোগের জন্য একই মাপের সকেট" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">LLM</span><span><time datetime="2026-11-29T00:00:00+06:00">২৯ নভেম্বর, ২০২৬</time> · ৩৬ মিনিটের পড়া</span></p>
+          <h3>মডেল কনটেক্সট প্রোটোকল, সহজ করে: AI অ্যাপ কীভাবে টুল আর ডেটার সঙ্গে যুক্ত হয়</h3>
+          <p>একটি AI মডেল নিজে থেকে আপনার ফাইল পড়তে, ডেটাবেসে কোয়েরি চালাতে বা টিকিট খুলতে পারে না। MCP হলো সেই ওপেন স্ট্যান্ডার্ড, যার মাধ্যমে যেকোনো AI অ্যাপ যেকোনো টুলের...</p>
+        </a>
+
+        <a href="/bn/blog/graph-neural-networks-explained/" class="post-card" data-cat="মেশিন লার্নিং">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1600&auto=format&fit=crop" alt="কক্ষপথ থেকে দেখা রাতের পৃথিবী, মহাদেশজুড়ে শহরের আলো যেন একটি নেটওয়ার্কের নোড আর এজের মতো একে অপরের সঙ্গে জুড়ে আছে" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">মেশিন লার্নিং</span><span><time datetime="2026-11-28T00:00:00+06:00">২৮ নভেম্বর, ২০২৬</time> · ৩০ মিনিটের পড়া</span></p>
+          <h3>গ্রাফ নিউরাল নেটওয়ার্ক, সহজ করে: একটি নোড কীভাবে প্রতিবেশীদের কাছ থেকে শেখে</h3>
+          <p>অণু, বন্ধুত্ব, রাস্তার মানচিত্র আর লেনদেন, সবই থাকে গ্রাফে, আর গ্রাফের কোনো প্রথম সারি নেই। তবু গ্রাফ নিউরাল নেটওয়ার্ক কীভাবে শেখে, অ্যানিমেশনে এক ধাপ এক ধাপ করে: মেসেজ...</p>
+        </a>
+
+        <a href="/bn/blog/evaluating-rag-without-a-lab/" class="post-card" data-cat="LLM">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1508437239324-d3cba279d4d0?q=80&w=1600&auto=format&fit=crop" alt="গাঢ় পাথরের ওপর রাখা নিখুঁত মাপার যন্ত্রের সাদাকালো ক্লোজ-আপ, খোদাই করা ডিগ্রির দাগসহ একটি স্টিলের প্রোট্র্যাক্টর" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">LLM</span><span><time datetime="2026-11-24T00:00:00+06:00">২৪ নভেম্বর, ২০২৬</time> · ২২ মিনিটের পড়া</span></p>
+          <h3>ল্যাব ছাড়াই RAG মূল্যায়ন: রিগ্রেশন ধরার একটি হার্নেস</h3>
+          <p>অ্যানোটেটর নেই, GPU নেই, ইভ্যাল ভেন্ডরও নেই। আছে শুধু প্রোডাকশন লগ, Postgres আর একটা বিকেল। কীভাবে এমন একটি RAG মূল্যায়ন হার্নেস বানাবেন, যা একটাই প্রশ্নের উত্তর দেয়: এই...</p>
+        </a>
+
+        <a href="/bn/blog/supervised-fine-tuning-llms/" class="post-card" data-cat="LLM">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1600&auto=format&fit=crop" alt="AI অক্ষর দুটির একটি বিমূর্ত 3D রেন্ডার" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">LLM</span><span><time datetime="2026-11-17T00:00:00+06:00">১৭ নভেম্বর, ২০২৬</time> · ৩০ মিনিটের পড়া</span></p>
+          <h3>LLM-এর সুপারভাইজড ফাইন-টিউনিং: লস ফাংশন থেকে LoRA পর্যন্ত</h3>
+          <p>সুপারভাইজড ফাইন-টিউনিং আসলে কী অপটিমাইজ করে, লস কেন মাস্ক করা হয়, একটি গ্রেডিয়েন্ট ধাপ কীভাবে পরের টোকেনের ডিস্ট্রিবিউশন নতুন করে গড়ে দেয়, আর LoRA ও QLoRA কীভাবে একটি...</p>
+        </a>
+
+        <a href="/bn/blog/production-rag-on-postgresql-with-pgvector/" class="post-card" data-cat="LLM">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1600&auto=format&fit=crop" alt="অন্ধকার একটি ডেটা সেন্টারে সারি সারি সার্ভার র‍্যাক, যার ফাঁকে ফাঁকে ফাইবার কেবল আর ছোট ছোট স্ট্যাটাস লাইট" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">LLM</span><span><time datetime="2026-11-05T00:00:00+06:00">৫ নভেম্বর, ২০২৬</time> · ৩২ মিনিটের পড়া</span></p>
+          <h3>PostgreSQL-এ প্রোডাকশন RAG: pgvector দিয়ে একটি টেকনিক্যাল ডিপ ডাইভ</h3>
+          <p>স্কিমা ডিজাইন, চাঙ্কিং, ব্যাচ এমবেডিং, HNSW টিউনিং, ফিল্টার করা ও হাইব্রিড সার্চ, রির‍্যাঙ্কিং, প্রম্পট ইনজেকশন প্রতিরোধ আর মূল্যায়ন, প্রতিটি ধাপের SQL ও Python কোডসহ।</p>
+        </a>
+
+        <a href="/bn/blog/how-to-become-a-business-analyst-beginners-guide/" class="post-card" data-cat="বিজনেস অ্যানালিটিক্স">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1600&auto=format&fit=crop" alt="ডেস্কের ওপর রাখা একটি ল্যাপটপ, স্ক্রিনে বার চার্ট আর KPI সংখ্যাসহ একটি অ্যানালিটিক্স ড্যাশবোর্ড" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">বিজনেস অ্যানালিটিক্স</span><span><time datetime="2026-11-04T00:00:00+06:00">৪ নভেম্বর, ২০২৬</time> · ১৭ মিনিটের পড়া</span></p>
+          <h3>কীভাবে একজন ভালো বিজনেস অ্যানালিস্ট হবেন: নতুনদের জন্য পূর্ণাঙ্গ গাইড</h3>
+          <p>শূন্য থেকে বিজনেস অ্যানালিটিক্স: দক্ষতা শিখুন, টুলে হাত পাকান, প্রজেক্ট বানান, আর ক্যারিয়ার শুরু করুন।</p>
+        </a>
+
+        <a href="/bn/blog/your-first-step-into-research/" class="post-card" data-cat="গবেষণা">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1600&auto=format&fit=crop" alt="অন্ধকার পটভূমিতে জ্বলজ্বলে সার্কিট বোর্ডের রেখা" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">গবেষণা</span><span><time datetime="2026-10-29T00:00:00+06:00">২৯ অক্টোবর, ২০২৬</time> · ১১ মিনিটের পড়া</span></p>
+          <h3>গবেষণায় আপনার প্রথম পদক্ষেপ: শুরু করতে সবকিছু জানার দরকার নেই</h3>
+          <p>গবেষণা মানে সব প্রশ্নের উত্তর জানা নয়। গবেষণা মানে আরও ভালো প্রশ্ন করার মতো কৌতূহল থাকা।</p>
+        </a>
+
+        <a href="/bn/blog/your-journey-into-machine-learning/" class="post-card" data-cat="মেশিন লার্নিং">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=1600&auto=format&fit=crop" alt="একটি বেঞ্চে বসে ট্যাবলেট থেকে পড়ছে একটি ছোট রোবট" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">মেশিন লার্নিং</span><span><time datetime="2026-10-28T00:00:00+06:00">২৮ অক্টোবর, ২০২৬</time> · ১০ মিনিটের পড়া</span></p>
+          <h3>মেশিন লার্নিংয়ে আপনার যাত্রা: ভয় ছাড়াই শুরু করার জন্য নতুনদের গাইড</h3>
+          <p>মেশিন লার্নিংয়ের যাত্রা শুরু করতে আপনাকে গণিতের জিনিয়াস বা দক্ষ প্রোগ্রামার হতে হবে না। দরকার শুধু কৌতূহল, ধারাবাহিকতা আর শুরু করার সাহস।</p>
+        </a>
+
+      </div>
+      <p class="blog-empty-filter" id="no-match" hidden>এই খোঁজের সাথে মেলে এমন কোনো লেখা এখনো নেই।</p>
+    </section>
+
+    <section class="section band contact subscribe">
+      <figure><img src="/assets/portrait.webp" width="696" height="697" loading="lazy" alt=""></figure>
+      <div>
+        <h2 class="section-title">নতুন লেখার খবর পান</h2>
+        <p class="section-sub">LinkedIn-এ ফলো করুন, প্রতিটি নতুন লেখা সেখানে শেয়ার করা হয়।</p>
+        <div class="hero-actions">
+          <a href="https://www.linkedin.com/in/masruk-habib" target="_blank" rel="noopener" class="btn btn-primary">LinkedIn-এ ফলো করুন<svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+          <a href="/#contact" class="btn">যোগাযোগ</a>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  
+  <footer class="footer frame">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <strong>Masruk Habib</strong>
+        <p>ঢাকার একজন কম্পিউটার ইঞ্জিনিয়ার ও উদ্যোক্তা। ডেটাকে সিদ্ধান্তে, আর মডেলকে বাস্তব প্রভাবে রূপ দিই।</p>
+        <span class="status">সহযোগিতার জন্য প্রস্তুত</span>
+      </div>
+      <div class="footer-col">
+        <h2>পাতাগুলো</h2>
+        <ul>
+          <li><a href="/#about">পরিচিতি</a></li>
+          <li><a href="/#experience">অভিজ্ঞতা</a></li>
+          <li><a href="/#projects">প্রজেক্ট</a></li>
+          <li><a href="/#research">গবেষণা</a></li>
+          <li><a href="/#skills">দক্ষতা</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>আরও</h2>
+        <ul>
+          <li><a href="/bn/blog/">লেখালেখি</a></li>
+          <li><a href="/assets/cv/Masruk-Habib-Resume.pdf?v=01fc70a0" target="_blank" rel="noopener">CV ডাউনলোড</a></li>
+          <li><a href="/#contact">যোগাযোগ</a></li>
+          <li><a href="/blog/feed.xml">RSS</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>অন্য কোথাও</h2>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/masruk-habib" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://x.com/masruk_habib" target="_blank" rel="noopener">X</a></li>
+          <li><a href="https://github.com/MasrukHabib" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://scholar.google.com/citations?user=9EaXFYcAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://public.tableau.com/app/profile/masruk.habib" target="_blank" rel="noopener">Tableau Public</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> Masruk Habib</p>
+      <p>ঢাকা, বাংলাদেশ</p>
+    </div>
+  </footer>
+
+
+  <script src="/js/main.js?v=1798481154"></script>
+  <script src="/js/blog.js?v=1798481154"></script>
+  <script data-goatcounter="https://masruk.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

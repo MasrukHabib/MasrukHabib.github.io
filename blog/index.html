@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0b0b" />
+  <script>document.documentElement.classList.add("js")</script>
+  <script>try{if(localStorage.getItem("blog-lang")==="bn")location.replace("/bn/blog/"+location.search)}catch(e){}</script>
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Blog | Masruk Habib</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Blog" />
+<meta name="author" content="Masruk Habib" />
+<meta property="og:locale" content="en" />
+<meta name="description" content="Deep dives into LLMs and RAG, plain-language research explainers, and real-world lessons from building products and businesses." />
+<meta property="og:description" content="Deep dives into LLMs and RAG, plain-language research explainers, and real-world lessons from building products and businesses." />
+<link rel="canonical" href="https://masrukhabib.github.io/blog/" />
+<meta property="og:url" content="https://masrukhabib.github.io/blog/" />
+<meta property="og:site_name" content="Masruk Habib" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="Blog" />
+<meta name="twitter:site" content="@masruk_habib" />
+<meta name="twitter:creator" content="@masruk_habib" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Masruk Habib"},"description":"Deep dives into LLMs and RAG, plain-language research explainers, and real-world lessons from building products and businesses.","headline":"Blog","url":"https://masrukhabib.github.io/blog/"}</script>
+<!-- End Jekyll SEO tag -->
+
+  <link type="application/atom+xml" rel="alternate" href="https://masrukhabib.github.io/blog/feed.xml" title="Masruk Habib" />
+  <link rel="alternate" hreflang="en" href="https://masrukhabib.github.io/blog/" />
+  <link rel="alternate" hreflang="bn" href="https://masrukhabib.github.io/bn/blog/" />
+  <link rel="alternate" hreflang="x-default" href="https://masrukhabib.github.io/blog/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b0b0b'/%3E%3Crect x='1' y='1' width='62' height='62' rx='15' fill='none' stroke='%23f5c451' stroke-opacity='.55' stroke-width='2'/%3E%3Ctext x='29' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='800' text-anchor='middle' fill='%23f4f3f1'%3EM%3C/text%3E%3Ccircle cx='47' cy='40' r='4' fill='%23f5c451'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css?v=1798481154" />
+  <link rel="stylesheet" href="/css/blog.css?v=1798481154" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  
+  <header class="nav frame" id="nav">
+    <nav class="nav-inner" aria-label="Main">
+      <a href="/" class="logo"><img src="/assets/portrait.webp" alt="" width="696" height="697"><span>Masruk Habib</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/#about">About</a></li>
+        <li><a href="/#experience">Experience</a></li>
+        <li><a href="/#projects">Projects</a></li>
+        <li><a href="/#research">Research</a></li>
+        <li><a href="/blog/" aria-current="page">Writing</a></li>
+      </ul>
+      <div class="nav-side">
+        <a class="nav-ext" href="https://github.com/MasrukHabib" target="_blank" rel="noopener">GitHub</a>
+        <a class="nav-ext" href="https://www.linkedin.com/in/masruk-habib" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="/#contact">Contact</a>
+        <a href="/assets/cv/Masruk-Habib-Resume.pdf?v=01fc70a0" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Download CV</a>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Choose language">
+        <span lang="en" aria-current="true">EN</span>
+        <a href="/bn/blog/" lang="bn" hreflang="bn" data-lang="bn">বাংলা</a>
+      </div>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+        <span class="nav-toggle-open"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span>
+        <span class="nav-toggle-close"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+      </button>
+    </nav>
+  </header>
+
+
+  <main id="main" class="frame">
+
+    <section class="hero hero-blog">
+      <div class="hero-copy">
+        <p class="eyebrow">Writing</p>
+        <h1 class="display blog-title">Notes from the lab</h1>
+        <p class="hero-lead">Deep dives into LLMs and RAG, plain-language research explainers, and real-world lessons from building products and businesses.</p>
+        <div class="hero-actions">
+          <a href="/blog/prompt-injection-explained/" class="btn btn-primary">Read the latest post</a>
+          <a href="#all-posts" class="btn">All posts<svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt class="eyebrow">Posts</dt><dd>10</dd></div>
+          <div><dt class="eyebrow">Topics</dt><dd>4</dd></div>
+          <div><dt class="eyebrow">Languages</dt><dd>2</dd></div>
+        </dl>
+      </div>
+      <div class="hero-art"><img src="/assets/portrait.webp" width="696" height="697" alt=""></div>
+    </section>
+    <section class="section band" id="featured">
+      <a href="/blog/prompt-injection-explained/" class="post-featured">
+        <div class="post-media"><img src="https://images.unsplash.com/photo-1525338078858-d762b5e32f2c?q=80&w=1600&auto=format&fit=crop" alt="A white robot assistant standing outside a shop in a covered shopping street while people walk past" onerror="this.parentNode.classList.add('img-dead')"></div>
+        <div class="post-body">
+          <p class="post-meta"><span class="tag tag-new">Latest</span><span class="tag">LLMs</span><span><time datetime="2026-12-16T00:00:00+06:00">DEC 16, 2026</time> · 28 MIN READ</span></p>
+          <h2>Nobody Hacked the AI. They Just Asked It Nicely.</h2>
+          <p>An AI assistant that reads your email also reads whatever strangers put in it, and it can't always tell a letter from an order. Taking advantage of that is called prompt injection. This post walks through how it works, what it did to Copilot, Gemini...</p>
+          <span class="btn">Read article<svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+        </div>
+      </a>
+    </section>
+
+    <section class="section" id="all-posts">
+      <div class="tile-head">
+        <span class="tile"><svg class="ic" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg></span>
+        <div>
+          <h2 class="section-title">All posts</h2>
+          <p class="section-sub">Pick a topic or search for something specific.</p>
+        </div>
+      </div>
+      <div class="blog-tools">
+        <div class="filter-chips" id="filters" role="group" aria-label="Filter posts by category">
+          <button type="button" class="active" aria-pressed="true" data-f="all">All</button>
+          <button type="button" aria-pressed="false" data-f="Business Analytics">Business Analytics</button>
+          <button type="button" aria-pressed="false" data-f="LLMs">LLMs</button>
+          <button type="button" aria-pressed="false" data-f="Machine Learning">Machine Learning</button>
+          <button type="button" aria-pressed="false" data-f="Research">Research</button>
+        </div>
+        <label class="blog-search"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input id="post-search" type="search" placeholder="Search posts..." aria-label="Search posts" /></label>
+      </div>
+
+      <div class="post-grid" id="post-grid">
+        <a href="/blog/prompt-injection-explained/" class="post-card is-featured" data-cat="LLMs">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1525338078858-d762b5e32f2c?q=80&w=1600&auto=format&fit=crop" alt="A white robot assistant standing outside a shop in a covered shopping street while people walk past" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">LLMs</span><span><time datetime="2026-12-16T00:00:00+06:00">DEC 16, 2026</time> · 28 MIN READ</span></p>
+          <h3>Nobody Hacked the AI. They Just Asked It Nicely.</h3>
+          <p>An AI assistant that reads your email also reads whatever strangers put in it, and it can't always tell a letter from an order. Taking advantage of that...</p>
+        </a>
+
+        <a href="/blog/edge-ai-and-tinyml-explained/" class="post-card" data-cat="Machine Learning">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1592659762303-90081d34b277?q=80&w=1600&auto=format&fit=crop" alt="A dark circuit board with gold contact pads around an empty chip footprint: a small square waiting for a tiny processor" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">Machine Learning</span><span><time datetime="2026-12-03T00:00:00+06:00">DEC 3, 2026</time> · 42 MIN READ</span></p>
+          <h3>Edge AI and TinyML, Explained: How a Neural Network Fits on a Chip With 256 KB of Memory</h3>
+          <p>Your phone listens for its wake word all day without sending a second of audio to the cloud. The trick is a tiny neural network on a low-power...</p>
+        </a>
+
+        <a href="/blog/model-context-protocol-explained/" class="post-card" data-cat="LLMs">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=1600&auto=format&fit=crop" alt="Blue and grey network cables plugged into numbered ports on a patch panel: one standard socket for every connection" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">LLMs</span><span><time datetime="2026-11-29T00:00:00+06:00">NOV 29, 2026</time> · 38 MIN READ</span></p>
+          <h3>The Model Context Protocol, Explained: How AI Apps Plug Into Tools and Data</h3>
+          <p>On its own, an AI model cannot read your files, query your database or file a ticket. MCP is the open standard that lets any AI app plug...</p>
+        </a>
+
+        <a href="/blog/graph-neural-networks-explained/" class="post-card" data-cat="Machine Learning">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1600&auto=format&fit=crop" alt="Earth at night seen from orbit, city lights strung together across a continent like the nodes and edges of a network" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">Machine Learning</span><span><time datetime="2026-11-28T00:00:00+06:00">NOV 28, 2026</time> · 33 MIN READ</span></p>
+          <h3>Graph Neural Networks, Explained: How a Node Learns from Its Neighbours</h3>
+          <p>Molecules, friendships, road maps and payments all live on graphs, and a graph has no first row. How graph neural networks learn anyway, one animated step at a...</p>
+        </a>
+
+        <a href="/blog/evaluating-rag-without-a-lab/" class="post-card" data-cat="LLMs">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1508437239324-d3cba279d4d0?q=80&w=1600&auto=format&fit=crop" alt="Black-and-white close-up of precision measuring instruments, a steel protractor with engraved degree marks, on a dark stone surface" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">LLMs</span><span><time datetime="2026-11-24T00:00:00+06:00">NOV 24, 2026</time> · 22 MIN READ</span></p>
+          <h3>Evaluating RAG Without a Lab: A Harness That Catches Regressions</h3>
+          <p>No annotators, no GPU, no eval vendor. Just production logs, Postgres and an afternoon. How to build a RAG evaluation harness that answers one question: did this change...</p>
+        </a>
+
+        <a href="/blog/supervised-fine-tuning-llms/" class="post-card" data-cat="LLMs">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1600&auto=format&fit=crop" alt="Abstract 3D render of the letters AI" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">LLMs</span><span><time datetime="2026-11-17T00:00:00+06:00">NOV 17, 2026</time> · 30 MIN READ</span></p>
+          <h3>Supervised Fine-Tuning of LLMs: From the Loss Function to LoRA</h3>
+          <p>What supervised fine-tuning actually optimizes, why the loss is masked, how one gradient step reshapes the next-token distribution, and how LoRA and QLoRA fit a 7B model on...</p>
+        </a>
+
+        <a href="/blog/production-rag-on-postgresql-with-pgvector/" class="post-card" data-cat="LLMs">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1600&auto=format&fit=crop" alt="Rows of server racks in a dark data centre, threaded with fibre cables and small status lights" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">LLMs</span><span><time datetime="2026-11-05T00:00:00+06:00">NOV 5, 2026</time> · 30 MIN READ</span></p>
+          <h3>Production RAG on PostgreSQL: A Technical Deep Dive with pgvector</h3>
+          <p>Schema design, chunking, batch embeddings, HNSW tuning, filtered and hybrid search, reranking, prompt-injection defence and evaluation, with the SQL and Python for every piece.</p>
+        </a>
+
+        <a href="/blog/how-to-become-a-business-analyst-beginners-guide/" class="post-card" data-cat="Business Analytics">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1600&auto=format&fit=crop" alt="A laptop on a desk showing an analytics dashboard with bar charts and KPI figures" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">Business Analytics</span><span><time datetime="2026-11-04T00:00:00+06:00">NOV 4, 2026</time> · 16 MIN READ</span></p>
+          <h3>How to Become a Good Business Analyst: A Complete Beginner's Guide</h3>
+          <p>From zero knowledge to Business Analytics: learn the skills, master the tools, build projects, and start your career.</p>
+        </a>
+
+        <a href="/blog/your-first-step-into-research/" class="post-card" data-cat="Research">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1600&auto=format&fit=crop" alt="Glowing circuit board traces on a dark background" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">Research</span><span><time datetime="2026-10-29T00:00:00+06:00">OCT 29, 2026</time> · 11 MIN READ</span></p>
+          <h3>Your First Step into Research: You Don't Need to Know Everything to Begin</h3>
+          <p>Research isn't about having all the answers. It's about having the curiosity to ask better questions.</p>
+        </a>
+
+        <a href="/blog/your-journey-into-machine-learning/" class="post-card" data-cat="Machine Learning">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=1600&auto=format&fit=crop" alt="A small robot sitting on a bench, reading from a tablet" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">Machine Learning</span><span><time datetime="2026-10-28T00:00:00+06:00">OCT 28, 2026</time> · 9 MIN READ</span></p>
+          <h3>Your Journey into Machine Learning: A Beginner’s Guide to Starting Without Fear</h3>
+          <p>You don’t need to be a genius at mathematics or an expert programmer to begin your Machine Learning journey. You just need curiosity, consistency, and the courage to...</p>
+        </a>
+
+      </div>
+      <p class="blog-empty-filter" id="no-match" hidden>No posts match that search yet.</p>
+    </section>
+
+    <section class="section band contact subscribe">
+      <figure><img src="/assets/portrait.webp" width="696" height="697" loading="lazy" alt=""></figure>
+      <div>
+        <h2 class="section-title">Get new posts</h2>
+        <p class="section-sub">Follow on LinkedIn, where every new post is shared.</p>
+        <div class="hero-actions">
+          <a href="https://www.linkedin.com/in/masruk-habib" target="_blank" rel="noopener" class="btn btn-primary">Follow on LinkedIn<svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+          <a href="/#contact" class="btn">Contact</a>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  
+  <footer class="footer frame">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <strong>Masruk Habib</strong>
+        <p>Computer engineer and entrepreneur in Dhaka. Turning data into decisions, and models into impact.</p>
+        <span class="status">Open to collaborations</span>
+      </div>
+      <div class="footer-col">
+        <h2>Navigate</h2>
+        <ul>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#experience">Experience</a></li>
+          <li><a href="/#projects">Projects</a></li>
+          <li><a href="/#research">Research</a></li>
+          <li><a href="/#skills">Skills</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>More</h2>
+        <ul>
+          <li><a href="/blog/">Writing</a></li>
+          <li><a href="/assets/cv/Masruk-Habib-Resume.pdf?v=01fc70a0" target="_blank" rel="noopener">Download CV</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          <li><a href="/blog/feed.xml">RSS</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Elsewhere</h2>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/masruk-habib" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://x.com/masruk_habib" target="_blank" rel="noopener">X</a></li>
+          <li><a href="https://github.com/MasrukHabib" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://scholar.google.com/citations?user=9EaXFYcAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://public.tableau.com/app/profile/masruk.habib" target="_blank" rel="noopener">Tableau Public</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> Masruk Habib</p>
+      <p>Dhaka, Bangladesh</p>
+    </div>
+  </footer>
+
+
+  <script src="/js/main.js?v=1798481154"></script>
+  <script src="/js/blog.js?v=1798481154"></script>
+  <script data-goatcounter="https://masruk.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
