@@ -168,9 +168,26 @@ h1, h2, h3 { color: var(--text-primary); }
   .hero-home .hero-actions { margin: 32px 0 38px; }
 }
 /* --p is the portrait's size, so the speech bubble can sit just above the head */
-.hero-home .hero-art { container-type: size; }
-.hero-home .hero-art > * { --p: min(100cqw, 100cqh - var(--hero-top, 74px) - 36px); }
-.hero-home .hero-art img { width: var(--p); height: var(--p); }
+/* Sohoj Dokan teals, brightest behind the head, fading into the page on the left */
+.hero:is(.hero-home, .hero-blog) .hero-art { container-type: size; background: linear-gradient(90deg, var(--bg-base), transparent 52%), radial-gradient(ellipse 75% 70% at 62% 40%, #34b5ae, #1c9e9a 28%, #006e6f 62%, #004e4f 86%, #003f40); }
+.hero:is(.hero-home, .hero-blog) .hero-art > * { --p: min(100cqw, 100cqh - var(--hero-top, 74px) - 36px); }
+.hero:is(.hero-home, .hero-blog) .hero-art img { width: var(--p); height: var(--p); }
+/* skill badges on two crossed orbits, like an atom, always behind the portrait. --f is a badge's place on its orbit (0 to 1),
+   chosen so badges don't touch where the orbits cross. They shrink at the back and grow at the front. */
+.hero-fx { --r: calc(var(--p) * 0.5); position: absolute; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%); mask-image: linear-gradient(90deg, transparent, #000 12%); transform-origin: calc(100% - var(--p) * 0.527) calc(100% - var(--p) * 0.7); animation: fx-in 1.4s cubic-bezier(0.2, 0.9, 0.3, 1) backwards; }
+.hero-fx > * { --tilt: -36deg; --way: 1; position: absolute; right: calc(var(--p) * 0.527); bottom: calc(var(--p) * 0.7); aspect-ratio: 1; border-radius: 50%; translate: 50% 50%; }
+.hero-fx > .alt { --tilt: 36deg; --way: -1; }
+.hero-fx b { width: calc(var(--p) * 1.1); background: radial-gradient(closest-side, rgba(120, 232, 222, 0.4), transparent); animation: fx-glow 6s ease-in-out infinite alternate; }
+.hero-fx s { width: calc(var(--r) * 2); aspect-ratio: 1 / 0.48; border: 1px solid rgba(201, 247, 241, 0.32); transform: rotate(var(--tilt)); }
+.hero-fx i { display: grid; place-items: center; width: calc(var(--p) * 0.07); color: #c9f7f1; background: #06302f; border: 1px solid rgba(201, 247, 241, 0.45); box-shadow: 0 6px 18px rgba(0, 30, 30, 0.35); transform: rotate(var(--tilt)) scaleY(0.48) rotate(calc(var(--way) * var(--f) * 360deg)) translateY(calc(var(--r) * -1)) rotate(calc(var(--way) * var(--f) * -360deg)) scaleY(2.0833) rotate(calc(var(--tilt) * -1)) scale(1); animation: fx-orbit 36s linear calc(var(--f) * -36s) infinite; }
+.hero-fx i svg { width: 52%; height: 52%; }
+@keyframes fx-in { from { transform: scale(0.35); opacity: 0; } }
+@keyframes fx-glow { from { transform: scale(0.9); opacity: 0.6; } to { transform: scale(1.1); } }
+@keyframes fx-orbit {
+  0% { transform: rotate(var(--tilt)) scaleY(0.48) rotate(calc(var(--way) * 0deg)) translateY(calc(var(--r) * -1)) rotate(calc(var(--way) * -0deg)) scaleY(2.0833) rotate(calc(var(--tilt) * -1)) scale(0.82); }
+  50% { transform: rotate(var(--tilt)) scaleY(0.48) rotate(calc(var(--way) * 180deg)) translateY(calc(var(--r) * -1)) rotate(calc(var(--way) * -180deg)) scaleY(2.0833) rotate(calc(var(--tilt) * -1)) scale(1.15); }
+  100% { transform: rotate(var(--tilt)) scaleY(0.48) rotate(calc(var(--way) * 360deg)) translateY(calc(var(--r) * -1)) rotate(calc(var(--way) * -360deg)) scaleY(2.0833) rotate(calc(var(--tilt) * -1)) scale(0.82); }
+}
 .hero-say {
   position: absolute; z-index: 2; right: calc(var(--p) * 0.527); bottom: calc(var(--p) + 13px); translate: 50% 0;
   width: max-content; max-width: min(410px, 100cqw - 56px); border-radius: 18px; background: #fff; color: #0b0b0b;
@@ -231,7 +248,7 @@ h1, h2, h3 { color: var(--text-primary); }
 
 /* experience */
 .tile-head { display: flex; align-items: center; gap: 28px; margin-bottom: 36px; }
-.tile { flex: none; display: grid; place-items: center; width: 112px; height: 112px; border-radius: 26px; color: #fff; background: linear-gradient(rgba(11, 11, 11, 0.25), rgba(11, 11, 11, 0.25)), url("../assets/hero-glow.webp") 72% 40% / 190% 100%; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.25), inset 0 0 26px rgba(255, 255, 255, 0.19), 0 0 34px rgba(53, 217, 174, 0.19); }
+.tile { flex: none; display: grid; place-items: center; width: 112px; height: 112px; border-radius: 26px; color: #fff; background: #006e6f; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.25), inset 0 0 26px rgba(255, 255, 255, 0.19), 0 0 34px rgba(53, 217, 174, 0.19); }
 .job { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 18px clamp(28px, 5vw, 80px); padding: 34px 0; border-top: 1px solid var(--border-subtle); }
 .job h3 { margin: 12px 0 10px; font-size: 1.625rem; font-weight: 700; line-height: 1.15; letter-spacing: var(--tracking-tight); }
 .job p { font-size: 0.9375rem; line-height: 1.5; color: var(--text-muted); }
@@ -358,7 +375,7 @@ a.pub:hover .pub-doi { color: var(--accent); }
   .hero, .split, .job, .contact, .grid-edu { grid-template-columns: minmax(0, 1fr); }
   .hero-copy { padding-right: var(--gut); padding-bottom: 36px; }
   .hero-art { height: min(96vw, 440px); }
-  .hero-home .hero-art { height: min(116vw, 526px); }
+  .hero.hero-home .hero-art { height: min(116vw, 526px); }
   .hero-art img { height: 92%; }
   .job { padding: 28px 0; }
   .tile-head { align-items: flex-start; gap: 18px; }
