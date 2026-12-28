@@ -29,6 +29,37 @@
     document.querySelectorAll("main section[id]").forEach((s) => spy.observe(s));
   }
 
+  /* ---------- Hero speech bubble: 1s of typing dots, then 7s of message, on every load ---------- */
+  const say = document.getElementById("hero-say");
+  if (say && "IntersectionObserver" in window) {
+    const hour = new Date().getHours();
+    document.getElementById("say-hello").textContent =
+      hour < 5 || hour >= 22 ? "Up late too?" : hour < 12 ? "Good morning!" : hour < 17 ? "Good afternoon!" : "Good evening!";
+    // one span per word, so the title arrives as if it is being said
+    const title = document.getElementById("say-title");
+    title.replaceChildren(...title.textContent.trim().split(/\s+/).flatMap((word, i) => {
+      const span = document.createElement("span");
+      span.textContent = word;
+      span.style.setProperty("--i", i);
+      return i ? [" ", span] : [span];
+    }));
+    const hide = () => {
+      if (say.matches(":hover, :focus-visible")) setTimeout(hide, 500); // someone is about to click it
+      else say.classList.remove("is-on");
+    };
+    // start once the portrait is on screen, which on phones is after a scroll
+    const seen = new IntersectionObserver((entries) => {
+      if (!entries.some((e) => e.isIntersecting)) return;
+      seen.disconnect();
+      setTimeout(() => {
+        say.classList.add("is-typing");
+        setTimeout(() => say.classList.replace("is-typing", "is-on"), 1000);
+        setTimeout(hide, 8000);
+      }, 500);
+    }, { threshold: 0.4 });
+    seen.observe(say.parentElement);
+  }
+
   /* ---------- Contact form -> mailto ---------- */
   document.getElementById("contact-form")?.addEventListener("submit", (e) => {
     e.preventDefault();

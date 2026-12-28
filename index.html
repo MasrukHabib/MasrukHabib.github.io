@@ -44,11 +44,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/style.css?v=1798488373" />
+  <link rel="stylesheet" href="/css/style.css?v=1798490965" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="frame"><a class="announce" href="/blog/prompt-injection-explained/"><span class="tag tag-new">New</span><span>Nobody Hacked the AI. They Just Asked It Nicely.</span><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+
   
   <header class="nav frame" id="nav">
     <nav class="nav-inner" aria-label="Main">
@@ -76,10 +76,10 @@
 
   <main id="main" class="frame">
 <!-- ================= HERO ================= -->
-    <section id="home" class="hero">
+    <section id="home" class="hero hero-home">
       <div class="hero-copy">
         <p class="eyebrow">Software engineer @ GoScurry.ai</p>
-        <h1 class="display">Turning research into real products.</h1>
+        <h1 class="display">Building intelligent systems through research and engineering</h1>
         <p class="hero-lead">I'm <strong>Masruk Habib</strong>, a computer engineer and entrepreneur in Dhaka. I design LLM and RAG systems, machine-learning pipelines and data products, and publish my research at IEEE.</p>
         <div class="hero-actions">
           <a href="#projects" class="btn btn-primary">View my work</a>
@@ -92,7 +92,18 @@
           <div><dt class="eyebrow">Blog posts</dt><dd>10</dd></div>
         </dl>
       </div>
-      <div class="hero-art"><img src="/assets/portrait.webp" width="696" height="697" alt="Illustrated portrait of Masruk Habib, smiling, in glasses and a grey blazer"></div>
+      <div class="hero-art">
+        <img src="/assets/portrait.webp" width="696" height="697" alt="Illustrated portrait of Masruk Habib, smiling, in glasses and a grey blazer">
+        <a class="hero-say" id="hero-say" href="/blog/prompt-injection-explained/">
+          <span class="say-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="say-body">
+            <span class="say-wave" aria-hidden="true">👋</span>
+            <span class="say-text"><small><span id="say-hello">Hey there!</span> I just wrote this.</small><strong id="say-title">Nobody Hacked the AI. They Just Asked It Nicely.</strong></span>
+            <span class="say-go"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+          </span>
+          <span class="say-time" aria-hidden="true"></span>
+        </a>
+      </div>
     </section>
 
     <!-- ================= ABOUT ================= -->
@@ -260,8 +271,8 @@
     <section id="research" class="section">
       <div class="section-head">
         <div>
-          <h2 class="section-title">Peer-reviewed and verifiable</h2>
-          <p class="section-sub">Each DOI links directly to the publisher's record.</p>
+          <h2 class="section-title">Published research</h2>
+          <p class="section-sub">Curiosity, tested and written down.</p>
         </div>
         <a class="btn" href="https://scholar.google.com/citations?user=9EaXFYcAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar<svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
       </div>
@@ -280,7 +291,12 @@
 
     <!-- ================= SKILLS ================= -->
     <section id="skills" class="section band">
-      <div class="section-head"><h2 class="section-title">The tools I reach for</h2></div>
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">What I work with</h2>
+          <p class="section-sub">The languages, frameworks and methods behind my research, data and AI work.</p>
+        </div>
+      </div>
       <div class="grid grid-skills">
         <article class="cell"><h3>AI &amp; ML</h3><p>Where most of my research and product work lives.</p>
           <ul class="chips"><li>LLMs and RAG systems</li><li>Vector search with pgvector</li><li>Machine and deep learning</li><li>Predictive modeling</li><li>Hyperparameter tuning</li><li>Anomaly detection</li><li>Time series: ARIMA, LSTM</li></ul>
@@ -422,7 +438,7 @@
   </footer>
 
 
-  <script src="/js/main.js?v=1798488373"></script>
+  <script src="/js/main.js?v=1798490965"></script>
   <script data-goatcounter="https://masruk.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
