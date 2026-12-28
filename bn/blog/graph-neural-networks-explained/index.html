@@ -37,8 +37,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/style.css?v=1798490965" />
-  <link rel="stylesheet" href="/css/blog.css?v=1798490965" />
+  <link rel="stylesheet" href="/css/style.css?v=1798491814" />
+  <link rel="stylesheet" href="/css/blog.css?v=1798491814" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.querySelector('.prose'),{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
@@ -98,6 +98,9 @@
         </header>
 
         <div class="article-layout">
+          <details class="side toc" id="toc" hidden>
+            <summary>এই লেখায়</summary>
+          </details>
           <div class="prose">
 <p>ডিপ লার্নিং যে ধরনের ডেটা নিয়ে বড় হয়েছে, তার বেশিরভাগেরই একটা নির্ভরযোগ্য আকার আছে। ছবি একটি গ্রিড: প্রতিটি পিক্সেলের ওপরে, নিচে আর দুই পাশে একটি করে পিক্সেল থাকে। বাক্য একটি সরলরেখা: প্রতিটি শব্দের আগে একটি শব্দ, পরে একটি। কনভোলিউশন আর ট্রান্সফরমার তৈরিই হয়েছে এই নিয়মিত গঠনকে ঘিরে।</p>
 
@@ -1366,8 +1369,14 @@
 </ul>
 
           </div>
-          <aside class="toc" id="toc" hidden>
-            <h2>এই লেখায়</h2>
+          <aside class="side side-posts" aria-labelledby="side-posts-title">
+            <h2 id="side-posts-title">আরও লেখা</h2>
+            <a href="/bn/blog/prompt-injection-explained/">AI-কে কেউ হ্যাক করেনি, শুধু ভদ্রভাবে বলেছিল</a>
+            <a href="/bn/blog/model-context-protocol-explained/">মডেল কনটেক্সট প্রোটোকল, সহজ করে: AI অ্যাপ কীভাবে টুল আর ডেটার সঙ্গে যুক্ত হয়</a>
+            <a href="/bn/blog/evaluating-rag-without-a-lab/">ল্যাব ছাড়াই RAG মূল্যায়ন: রিগ্রেশন ধরার একটি হার্নেস</a>
+            <a href="/bn/blog/supervised-fine-tuning-llms/">LLM-এর সুপারভাইজড ফাইন-টিউনিং: লস ফাংশন থেকে LoRA পর্যন্ত</a>
+            <a href="/bn/blog/production-rag-on-postgresql-with-pgvector/">PostgreSQL-এ প্রোডাকশন RAG: pgvector দিয়ে একটি টেকনিক্যাল ডিপ ডাইভ</a>
+            <a href="/bn/blog/how-to-become-a-business-analyst-beginners-guide/">কীভাবে একজন ভালো বিজনেস অ্যানালিস্ট হবেন: নতুনদের জন্য পূর্ণাঙ্গ গাইড</a>
           </aside>
         </div>
 
@@ -1453,8 +1462,8 @@
   </footer>
 
 
-  <script src="/js/main.js?v=1798490965"></script>
-  <script src="/js/blog.js?v=1798490965"></script>
+  <script src="/js/main.js?v=1798491814"></script>
+  <script src="/js/blog.js?v=1798491814"></script>
   <script data-goatcounter="https://masruk.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

@@ -107,6 +107,14 @@
       return a;
     });
     toc.hidden = false;
+    const wide = window.matchMedia("(min-width: 1201px)");
+    const fit = () => { toc.open = wide.matches; };
+    fit();
+    wide.addEventListener("change", fit);
+    toc.addEventListener("click", (e) => {
+      if (wide.matches) { if (e.target.closest("summary")) e.preventDefault(); } // always open beside the article
+      else if (e.target.closest("a")) toc.open = false;
+    });
     const spy = () => {
       let i = 0;
       headings.forEach((h, n) => { if (h.getBoundingClientRect().top < 140) i = n; });

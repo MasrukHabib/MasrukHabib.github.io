@@ -37,8 +37,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/style.css?v=1798490965" />
-  <link rel="stylesheet" href="/css/blog.css?v=1798490965" />
+  <link rel="stylesheet" href="/css/style.css?v=1798491814" />
+  <link rel="stylesheet" href="/css/blog.css?v=1798491814" />
 </head>
 <body>
   <a class="skip-link" href="#main">মূল লেখায় যান</a>
@@ -95,6 +95,9 @@
         </header>
 
         <div class="article-layout">
+          <details class="side toc" id="toc" hidden>
+            <summary>এই লেখায়</summary>
+          </details>
           <div class="prose">
 <p>বেশিরভাগ RAG টিউটোরিয়াল ঠিক সেখানেই শেষ হয়, যেখান থেকে আসল কঠিন কাজ শুরু। কয়েকটা PDF ভাগ করলেন, চাঙ্কগুলো এমবেড করলেন, একটা কোসাইন (cosine) সার্চ চালালেন, সেরা পাঁচটা ফল প্রম্পটে বসিয়ে দিলেন, আর ডেমো চলে গেল। তারপর আসল ব্যবহারকারীরা আসল প্রশ্ন নিয়ে আসেন, আর সিস্টেম এমনভাবে ব্যর্থ হতে শুরু করে যা চোখে পড়াই কঠিন। দরকারি প্যাসেজটা ডেটাবেসে ঠিকই আছে, কিন্তু মডেল পর্যন্ত কখনো পৌঁছায় না। একটা টেন্যান্ট ফিল্টার চুপচাপ দশটার বদলে তিনটা ফল ফেরত দেয়। এমবেডিং মডেল আপগ্রেড করতে গিয়ে একই ইনডেক্সে দুটো ভেক্টর স্পেস মিশে যায়। কর্পাসের কোনো একটা ডকুমেন্ট মডেলকে বলে দেয় তার নির্দেশনা উপেক্ষা করতে।</p>
 
@@ -1307,8 +1310,14 @@ Cite every claim with its document index, like [2]."""</span>
 </ul>
 
           </div>
-          <aside class="toc" id="toc" hidden>
-            <h2>এই লেখায়</h2>
+          <aside class="side side-posts" aria-labelledby="side-posts-title">
+            <h2 id="side-posts-title">আরও লেখা</h2>
+            <a href="/bn/blog/prompt-injection-explained/">AI-কে কেউ হ্যাক করেনি, শুধু ভদ্রভাবে বলেছিল</a>
+            <a href="/bn/blog/model-context-protocol-explained/">মডেল কনটেক্সট প্রোটোকল, সহজ করে: AI অ্যাপ কীভাবে টুল আর ডেটার সঙ্গে যুক্ত হয়</a>
+            <a href="/bn/blog/graph-neural-networks-explained/">গ্রাফ নিউরাল নেটওয়ার্ক, সহজ করে: একটি নোড কীভাবে প্রতিবেশীদের কাছ থেকে শেখে</a>
+            <a href="/bn/blog/evaluating-rag-without-a-lab/">ল্যাব ছাড়াই RAG মূল্যায়ন: রিগ্রেশন ধরার একটি হার্নেস</a>
+            <a href="/bn/blog/supervised-fine-tuning-llms/">LLM-এর সুপারভাইজড ফাইন-টিউনিং: লস ফাংশন থেকে LoRA পর্যন্ত</a>
+            <a href="/bn/blog/how-to-become-a-business-analyst-beginners-guide/">কীভাবে একজন ভালো বিজনেস অ্যানালিস্ট হবেন: নতুনদের জন্য পূর্ণাঙ্গ গাইড</a>
           </aside>
         </div>
 
@@ -1394,8 +1403,8 @@ Cite every claim with its document index, like [2]."""</span>
   </footer>
 
 
-  <script src="/js/main.js?v=1798490965"></script>
-  <script src="/js/blog.js?v=1798490965"></script>
+  <script src="/js/main.js?v=1798491814"></script>
+  <script src="/js/blog.js?v=1798491814"></script>
   <script data-goatcounter="https://masruk.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

@@ -37,8 +37,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/style.css?v=1798490965" />
-  <link rel="stylesheet" href="/css/blog.css?v=1798490965" />
+  <link rel="stylesheet" href="/css/style.css?v=1798491814" />
+  <link rel="stylesheet" href="/css/blog.css?v=1798491814" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -95,6 +95,9 @@
         </header>
 
         <div class="article-layout">
+          <details class="side toc" id="toc" hidden>
+            <summary>On this page</summary>
+          </details>
           <div class="prose">
 <p>Most RAG tutorials end where the hard part begins. You split a few PDFs, embed the chunks, run a cosine search, paste the top five results into a prompt, and the demo works. Then real users arrive with real questions, and the system starts failing in ways that are hard to see. The right passage exists but never reaches the model. A tenant filter quietly returns three results instead of ten. An embedding model upgrade mixes two vector spaces in one index. A document in the corpus tells the model to ignore its instructions.</p>
 
@@ -1307,8 +1310,14 @@ Cite every claim with its document index, like [2]."""</span>
 </ul>
 
           </div>
-          <aside class="toc" id="toc" hidden>
-            <h2>On this page</h2>
+          <aside class="side side-posts" aria-labelledby="side-posts-title">
+            <h2 id="side-posts-title">More posts</h2>
+            <a href="/blog/prompt-injection-explained/">Nobody Hacked the AI. They Just Asked It Nicely.</a>
+            <a href="/blog/edge-ai-and-tinyml-explained/">Edge AI and TinyML, Explained: How a Neural Network Fits on a Chip With 256 KB of Memory</a>
+            <a href="/blog/model-context-protocol-explained/">The Model Context Protocol, Explained: How AI Apps Plug Into Tools and Data</a>
+            <a href="/blog/graph-neural-networks-explained/">Graph Neural Networks, Explained: How a Node Learns from Its Neighbours</a>
+            <a href="/blog/evaluating-rag-without-a-lab/">Evaluating RAG Without a Lab: A Harness That Catches Regressions</a>
+            <a href="/blog/supervised-fine-tuning-llms/">Supervised Fine-Tuning of LLMs: From the Loss Function to LoRA</a>
           </aside>
         </div>
 
@@ -1394,8 +1403,8 @@ Cite every claim with its document index, like [2]."""</span>
   </footer>
 
 
-  <script src="/js/main.js?v=1798490965"></script>
-  <script src="/js/blog.js?v=1798490965"></script>
+  <script src="/js/main.js?v=1798491814"></script>
+  <script src="/js/blog.js?v=1798491814"></script>
   <script data-goatcounter="https://masruk.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
