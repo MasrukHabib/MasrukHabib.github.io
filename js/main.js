@@ -29,7 +29,7 @@
     document.querySelectorAll("main section[id]").forEach((s) => spy.observe(s));
   }
 
-  /* ---------- Hero speech bubble: 1s of typing dots, then 7s of message, on every load ---------- */
+  /* ---------- Hero speech bubble: 1s of typing dots, then 14s of message, on every load ---------- */
   const say = document.getElementById("hero-say");
   if (say && "IntersectionObserver" in window) {
     const hour = new Date().getHours();
@@ -54,7 +54,7 @@
       setTimeout(() => {
         say.classList.add("is-typing");
         setTimeout(() => say.classList.replace("is-typing", "is-on"), 1000);
-        setTimeout(hide, 8000);
+        setTimeout(hide, 15000);
       }, 500);
     }, { threshold: 0.4 });
     seen.observe(say.parentElement);
