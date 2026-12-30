@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://masrukhabib.github.io/blog/feed.xml" rel="self" type="application/atom+xml" /><link href="https://masrukhabib.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-31T00:35:07+06:00</updated><id>https://masrukhabib.github.io/blog/feed.xml</id><title type="html">Masruk Habib</title><subtitle>Writing on LLMs, applied ML research and building a business, by Masruk Habib.</subtitle><author><name>Masruk Habib</name></author><entry xml:lang="en"><title type="html">Code Fast, Think Long</title><link href="https://masrukhabib.github.io/blog/code-fast-think-long/" rel="alternate" type="text/html" title="Code Fast, Think Long" /><published>2026-12-30T00:00:00+06:00</published><updated>2026-12-30T00:00:00+06:00</updated><id>https://masrukhabib.github.io/blog/code-fast-think-long</id><content type="html" xml:base="https://masrukhabib.github.io/blog/code-fast-think-long/"><![CDATA[<p>You type a prompt and the AI writes 200 lines. You run it and it breaks, so you paste the error back, and now it works. You ship it before your tea gets cold.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://masrukhabib.github.io/blog/feed.xml" rel="self" type="application/atom+xml" /><link href="https://masrukhabib.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-31T05:16:13+06:00</updated><id>https://masrukhabib.github.io/blog/feed.xml</id><title type="html">Masruk Habib</title><subtitle>Writing on LLMs, applied ML research and building a business, by Masruk Habib.</subtitle><author><name>Masruk Habib</name></author><entry xml:lang="en"><title type="html">Code Fast, Think Long</title><link href="https://masrukhabib.github.io/blog/code-fast-think-long/" rel="alternate" type="text/html" title="Code Fast, Think Long" /><published>2026-12-30T00:00:00+06:00</published><updated>2026-12-30T00:00:00+06:00</updated><id>https://masrukhabib.github.io/blog/code-fast-think-long</id><content type="html" xml:base="https://masrukhabib.github.io/blog/code-fast-think-long/"><![CDATA[<p>You type a prompt and the AI writes 200 lines. You run it and it breaks, so you paste the error back, and now it works. You ship it before your tea gets cold.</p>
 
 <p>It feels like a superpower, right up to the day you need to change something.</p>
 
@@ -185,7 +185,7 @@ html:not(.js) .vibe { display: none; }
 "endSame": "Planning everything would have taken exactly as long."
 }
 </script>
-<script defer src="/js/vibe-lab.js?v=1798655707"></script>
+<script defer src="/js/vibe-lab.js?v=1798672573"></script>
 
 
 <p>If you patch all six, it takes 8 hours 30 minutes. If you plan all six, it takes 7 hours 12 minutes. The odd thing is that patching was ahead for the first three requests, which is about when most of us decide it’s working.</p>
@@ -483,7 +483,7 @@ html:not(.js) .vibe { display: none; }
 "endSame": "সব ভেবে করলেও ঠিক এতটাই লাগত।"
 }
 </script>
-<script defer src="/js/vibe-lab.js?v=1798655707"></script>
+<script defer src="/js/vibe-lab.js?v=1798672573"></script>
 
 
 <p>ছয়টাই জোড়াতালি দিলে লাগে ৮ ঘণ্টা ৩০ মিনিট, ছয়টাই ভেবে করলে ৭ ঘণ্টা ১২ মিনিট। মজার ব্যাপার হলো, প্রথম তিনটা কাজ পর্যন্ত জোড়াতালিই এগিয়ে ছিল। আর আমরা বেশির ভাগ মানুষ ঠিক ওই সময়েই ধরে নিই, এভাবেই চলবে।</p>
@@ -956,7 +956,7 @@ html:not(.js) .lab { display: none; }
 "total": "{n} of {m} attacks get through"
 }
 </script>
-<script defer src="/js/injection-lab.js?v=1798655707"></script>
+<script defer src="/js/injection-lab.js?v=1798672573"></script>
 
 
 <p>If you’re not sure where to start, try it in this order.</p>
@@ -1695,7 +1695,7 @@ html:not(.js) .lab { display: none; }
 "total": "{m}টা আক্রমণের মধ্যে {n}টা সফল"
 }
 </script>
-<script defer src="/js/injection-lab.js?v=1798655707"></script>
+<script defer src="/js/injection-lab.js?v=1798672573"></script>
 
 
 <p>কোথা থেকে শুরু করবেন বুঝতে না পারলে এভাবে এগোন।</p>
