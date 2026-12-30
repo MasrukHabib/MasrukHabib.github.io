@@ -170,7 +170,7 @@ h1, h2, h3 { color: var(--text-primary); }
   .hero-home .hero-actions { margin: 32px 0 38px; }
 }
 /* --p is the portrait's size, so the speech bubble can sit just above the head */
-/* Sohoj Dokan teals, brightest behind the head, fading into the page on the left */
+/* Teals, brightest behind the head, fading into the page on the left */
 .hero:is(.hero-home, .hero-blog) .hero-art { container-type: size; background: linear-gradient(90deg, var(--bg-base), transparent 52%), radial-gradient(ellipse 75% 70% at 62% 40%, #34b5ae, #1c9e9a 28%, #006e6f 62%, #004e4f 86%, #003f40); }
 /* home and Writing: tiny faded squares over the teal, behind the portrait, fading out towards the text */
 .hero:is(.hero-home, .hero-blog) .hero-art::before { content: ""; position: absolute; inset: 0; background: url("../assets/hero-squares.svg") right top; opacity: 0.45; pointer-events: none; -webkit-mask-image: linear-gradient(90deg, transparent 8%, #000 60%); mask-image: linear-gradient(90deg, transparent 8%, #000 60%); }
@@ -276,6 +276,12 @@ h1, h2, h3 { color: var(--text-primary); }
 .go:hover .ic { transform: translateX(3px); }
 .cell-wide { grid-column: span 2; display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; gap: 26px; }
 .cell-wide > div:first-child { display: flex; flex-direction: column; align-items: flex-start; }
+.case { width: 100%; margin-top: 12px; font-size: 0.9375rem; line-height: 1.5; }
+.case summary { width: fit-content; padding: 4px 0; font-weight: 500; color: var(--text-primary); cursor: pointer; }
+.case dl { margin: 6px 0 2px; padding-left: 14px; border-left: 1px solid var(--border-medium); }
+.case dt { font-weight: 600; color: var(--text-primary); }
+.case dd { margin-bottom: 8px; color: var(--text-muted); }
+.more { display: none; }
 .featured .num, .featured .go { color: var(--accent); }
 .featured .go { background: var(--accent-subtle); border-color: var(--border-accent); }
 .featured .go:hover { background: rgba(245, 196, 81, 0.14); }
@@ -331,9 +337,13 @@ a.pub:hover .pub-doi { color: var(--accent); }
   -webkit-mask: linear-gradient(#000 62%, transparent 96%), linear-gradient(90deg, #000 74%, transparent 99%); -webkit-mask-composite: source-in;
   mask: linear-gradient(#000 62%, transparent 96%) intersect, linear-gradient(90deg, #000 74%, transparent 99%);
 }
+.lost { min-height: 60vh; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+.lost .display { margin-top: 14px; }
+.lost .hero-actions { margin-top: 32px; }
 .contact-ways { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 22px; font-size: 0.9375rem; color: var(--text-muted); }
 .contact-ways a { border-bottom: 1px solid var(--border-medium); color: var(--text-primary); }
-.contact-ways a:hover { border-color: var(--accent); }
+.contact-ways button { border: 0; border-bottom: 1px solid var(--border-medium); background: none; font: inherit; color: var(--text-primary); cursor: pointer; }
+.contact-ways button:hover, .contact-ways a:hover { border-color: var(--accent); }
 .contact-form { display: grid; grid-template-columns: 1fr 1.5fr; gap: 14px 10px; margin-top: 32px; padding: 28px; border: 1px solid var(--border-subtle); border-radius: var(--r-lg); background: var(--bg-surface); }
 .contact-form h3, .contact-form .full { grid-column: 1 / -1; }
 .contact-form h3 { font-size: 1.25rem; font-weight: 700; letter-spacing: -0.015em; }
@@ -382,6 +392,11 @@ a.pub:hover .pub-doi { color: var(--accent); }
 @media (max-width: 600px) {
   .grid, .post-grid, .cell-wide, .contact-form { grid-template-columns: minmax(0, 1fr); }
   .certs { columns: 1; }
+  .hero-home .hero-actions { gap: 8px; }
+  .hero-home .hero-actions .btn { flex: 1 1 auto; justify-content: center; padding-inline: 8px; }
+  /* long lists start short, and the button after them shows the rest */
+  .js .cut-3:not(.open) > :nth-child(n + 4), .js .cut-4:not(.open) > :nth-child(n + 5), .js .cut-5:not(.open) > :nth-child(n + 6) { display: none; }
+  .js .cut:not(.open) + .more { display: flex; justify-content: center; width: 100%; margin-top: 16px; }
   .pub { grid-template-columns: 1fr auto; gap: 10px; }
   .pub-main { grid-column: 1 / -1; grid-row: 2; }
   .hero-stats { justify-content: space-between; gap: 18px; }

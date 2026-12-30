@@ -60,14 +60,47 @@
     seen.observe(say.parentElement);
   }
 
-  /* ---------- Contact form -> mailto ---------- */
-  document.getElementById("contact-form")?.addEventListener("submit", (e) => {
+  /* ---------- Phones: show the rest of a shortened list ---------- */
+  document.querySelectorAll(".more").forEach((btn) => btn.addEventListener("click", () => {
+    const list = btn.previousElementSibling;
+    const first = [...list.children].find((el) => !el.offsetParent);
+    list.classList.add("open"); // this also hides the button, so move focus to the first new item
+    if (!first) return;
+    first.tabIndex = -1;
+    first.focus({ preventScroll: true });
+  }));
+
+  /* ---------- Contact form: send to contact_endpoint, or open an email app if there is none ---------- */
+  document.getElementById("contact-form")?.addEventListener("submit", async (e) => {
     e.preventDefault();
-    const value = (id) => document.getElementById(id).value.trim();
+    const form = e.currentTarget, value = (id) => document.getElementById(id).value.trim();
     const name = value("cf-name");
-    const subject = encodeURIComponent("Portfolio inquiry from " + name);
-    const body = encodeURIComponent(value("cf-msg") + "\n\n" + name + "\n" + value("cf-email"));
-    window.location.href = "mailto:masrukjim@gmail.com?subject=" + subject + "&body=" + body;
+    if (!form.dataset.endpoint) {
+      const subject = encodeURIComponent("Portfolio inquiry from " + name);
+      const body = encodeURIComponent(value("cf-msg") + "\n\n" + name + "\n" + value("cf-email"));
+      window.location.href = "mailto:masrukjim@gmail.com?subject=" + subject + "&body=" + body;
+      return;
+    }
+    const note = document.getElementById("cf-note"), send = form.querySelector("[type=submit]");
+    send.disabled = true;
+    note.textContent = "Sending...";
+    try {
+      const res = await fetch(form.dataset.endpoint, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } });
+      if (!res.ok) throw new Error(res.status);
+      form.reset();
+      note.textContent = "Sent. Thank you, I'll reply soon.";
+    } catch {
+      note.textContent = "That didn't send. Your message is still here, so try again or email me at masrukjim@gmail.com.";
+    }
+    send.disabled = false;
+  });
+
+  /* ---------- Copy the email address ---------- */
+  document.getElementById("copy-email")?.addEventListener("click", async (e) => {
+    const btn = e.currentTarget, label = "Copy email address";
+    try { await navigator.clipboard.writeText(btn.dataset.email); btn.textContent = "Copied"; }
+    catch { btn.textContent = "Couldn't copy"; }
+    setTimeout(() => { btn.textContent = label; }, 2000);
   });
 
   /* ---------- Footer year ---------- */
