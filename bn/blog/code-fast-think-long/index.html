@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0b0b" />
+  <script>document.documentElement.classList.add("js")</script>
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>কোড লিখুন দ্রুত, ভাবুন দূর পর্যন্ত | Masruk Habib</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="কোড লিখুন দ্রুত, ভাবুন দূর পর্যন্ত" />
+<meta name="author" content="Masruk Habib" />
+<meta property="og:locale" content="bn_BD" />
+<meta name="description" content="অ্যানিমেশন আর নিজে খেলার মতো একটা গেমসহ ট্যাকটিক্যাল ও স্ট্র্যাটেজিক ভাইব কোডিংয়ের ছোট, সহজ বাংলা গাইড। AI দিয়ে করা চটজলদি সমাধান কীভাবে জমে, জন অস্টারহাউটের স্ট্র্যাটেজিক প্রোগ্রামিংয়ের ধারণা এখানে কীভাবে খাটে, কখন ফেলে দেওয়ার মতো কোডই ঠিক আছে, আর Claude Code বা যেকোনো AI টুলে বসানোর মতো নিয়ম।" />
+<meta property="og:description" content="অ্যানিমেশন আর নিজে খেলার মতো একটা গেমসহ ট্যাকটিক্যাল ও স্ট্র্যাটেজিক ভাইব কোডিংয়ের ছোট, সহজ বাংলা গাইড। AI দিয়ে করা চটজলদি সমাধান কীভাবে জমে, জন অস্টারহাউটের স্ট্র্যাটেজিক প্রোগ্রামিংয়ের ধারণা এখানে কীভাবে খাটে, কখন ফেলে দেওয়ার মতো কোডই ঠিক আছে, আর Claude Code বা যেকোনো AI টুলে বসানোর মতো নিয়ম।" />
+<link rel="canonical" href="https://masrukhabib.github.io/bn/blog/code-fast-think-long/" />
+<meta property="og:url" content="https://masrukhabib.github.io/bn/blog/code-fast-think-long/" />
+<meta property="og:site_name" content="Masruk Habib" />
+<meta property="og:image" content="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?q=80&w=1600&auto=format&fit=crop" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-30T00:00:00+06:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?q=80&w=1600&auto=format&fit=crop" />
+<meta property="twitter:title" content="কোড লিখুন দ্রুত, ভাবুন দূর পর্যন্ত" />
+<meta name="twitter:site" content="@masruk_habib" />
+<meta name="twitter:creator" content="@masruk_habib" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Masruk Habib"},"dateModified":"2026-12-30T00:00:00+06:00","datePublished":"2026-12-30T00:00:00+06:00","description":"অ্যানিমেশন আর নিজে খেলার মতো একটা গেমসহ ট্যাকটিক্যাল ও স্ট্র্যাটেজিক ভাইব কোডিংয়ের ছোট, সহজ বাংলা গাইড। AI দিয়ে করা চটজলদি সমাধান কীভাবে জমে, জন অস্টারহাউটের স্ট্র্যাটেজিক প্রোগ্রামিংয়ের ধারণা এখানে কীভাবে খাটে, কখন ফেলে দেওয়ার মতো কোডই ঠিক আছে, আর Claude Code বা যেকোনো AI টুলে বসানোর মতো নিয়ম।","headline":"কোড লিখুন দ্রুত, ভাবুন দূর পর্যন্ত","image":"https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?q=80&w=1600&auto=format&fit=crop","mainEntityOfPage":{"@type":"WebPage","@id":"https://masrukhabib.github.io/bn/blog/code-fast-think-long/"},"url":"https://masrukhabib.github.io/bn/blog/code-fast-think-long/"}</script>
+<!-- End Jekyll SEO tag -->
+
+  <link type="application/atom+xml" rel="alternate" href="https://masrukhabib.github.io/blog/feed.xml" title="Masruk Habib" />
+  <link rel="alternate" hreflang="en" href="https://masrukhabib.github.io/blog/code-fast-think-long/" />
+  <link rel="alternate" hreflang="bn" href="https://masrukhabib.github.io/bn/blog/code-fast-think-long/" />
+  <link rel="alternate" hreflang="x-default" href="https://masrukhabib.github.io/blog/code-fast-think-long/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b0b0b'/%3E%3Crect x='1' y='1' width='62' height='62' rx='15' fill='none' stroke='%23f5c451' stroke-opacity='.55' stroke-width='2'/%3E%3Ctext x='29' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='800' text-anchor='middle' fill='%23f4f3f1'%3EM%3C/text%3E%3Ccircle cx='47' cy='40' r='4' fill='%23f5c451'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css?v=1798622875" />
+  <link rel="stylesheet" href="/css/blog.css?v=1798622875" />
+</head>
+<body>
+  <a class="skip-link" href="#main">মূল লেখায় যান</a>
+
+  
+  <header class="nav frame" id="nav">
+    <nav class="nav-inner" aria-label="Main">
+      <a href="/" class="logo"><img src="/assets/portrait.webp" alt="" width="696" height="697"><span>Masruk Habib</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/#about">পরিচিতি</a></li>
+        <li><a href="/#experience">অভিজ্ঞতা</a></li>
+        <li><a href="/#projects">প্রজেক্ট</a></li>
+        <li><a href="/#research">গবেষণা</a></li>
+        <li><a href="/bn/blog/" aria-current="page">লেখালেখি</a></li>
+      </ul>
+      <div class="nav-side">
+        <a class="nav-ext" href="https://github.com/MasrukHabib" target="_blank" rel="noopener">GitHub</a>
+        <a class="nav-ext" href="https://www.linkedin.com/in/masruk-habib" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="/#contact">যোগাযোগ</a>
+        <a href="/assets/cv/Masruk-Habib-Resume.pdf?v=a33d3fdc" target="_blank" rel="noopener" class="btn btn-primary btn-sm">CV ডাউনলোড</a>
+      </div>
+      <div class="lang-switch" role="group" aria-label="ভাষা বেছে নিন">
+        <a href="/blog/code-fast-think-long/" lang="en" hreflang="en" data-lang="en" aria-label="English">EN</a>
+        <span lang="bn" aria-current="true">বাংলা</span>
+      </div>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="মেনু" aria-expanded="false" aria-controls="nav-links">
+        <span class="nav-toggle-open"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span>
+        <span class="nav-toggle-close"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+      </button>
+    </nav>
+  </header>
+
+
+  <main id="main" class="frame">
+<article class="article-wrap">
+        <header class="hero hero-article">
+          <div class="hero-copy">
+          <a href="/bn/blog/" class="back-link"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>সব লেখা</a>
+          <p class="post-meta"><span class="tag tag-solid">LLM</span><span><time datetime="2026-12-30T00:00:00+06:00">৩০ ডিসেম্বর, ২০২৬</time> · ৭ মিনিটের পড়া<span id="views" data-src="https://masruk.goatcounter.com/counter/%2Fbn%2Fblog%2Fcode-fast-think-long%2F.json" data-from="1" data-one="বার পড়া হয়েছে" data-many="বার পড়া হয়েছে" hidden></span></span></p>
+          <h1 class="article-title">কোড লিখুন দ্রুত, ভাবুন দূর পর্যন্ত</h1>
+          <p class="article-lede">এক প্রম্পটে অ্যাপ চালু। চার সপ্তাহ পরে দেখা গেল, একই ছাত্রের কাছ থেকে কাটা হচ্ছে এক দাম, ইমেইলে যাচ্ছে আরেক দাম, আর মালিক দেখছেন তৃতীয় একটা। ট্যাকটিক্যাল আর স্ট্র্যাটেজিক ভাইব কোডিং নিয়ে ছোট একটা লেখা, সঙ্গে তফাতটা নিজে টের পাওয়ার মতো একটা খেলা আর AI টুলে বসিয়ে দেওয়ার মতো কিছু নিয়ম।</p>
+          <div class="byline">
+            <img src="/assets/profile.webp" alt="" width="44" height="44">
+            <div><strong>Masruk Habib</strong><small>কম্পিউটার ইঞ্জিনিয়ার · গবেষক</small></div>
+            <div class="share">
+              <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fmasrukhabib.github.io%2Fbn%2Fblog%2Fcode-fast-think-long%2F" target="_blank" rel="noopener" aria-label="LinkedIn-এ শেয়ার করুন"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+              <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fmasrukhabib.github.io%2Fbn%2Fblog%2Fcode-fast-think-long%2F&amp;text=%E0%A6%95%E0%A7%8B%E0%A6%A1+%E0%A6%B2%E0%A6%BF%E0%A6%96%E0%A7%81%E0%A6%A8+%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A7%81%E0%A6%A4%2C+%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%81%E0%A6%A8+%E0%A6%A6%E0%A7%82%E0%A6%B0+%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%A8%E0%A7%8D%E0%A6%A4" target="_blank" rel="noopener" aria-label="X-এ শেয়ার করুন"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.78zm-1.08 16.18h1.7L7.4 4.73H5.58z"/></svg></a>
+              <button type="button" class="copy-link" aria-label="লিংক কপি করুন"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+            </div>
+          </div>
+          </div>
+          <div class="hero-art has-cover"><img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?q=80&w=1600&auto=format&fit=crop" alt="কাগজের ওপর কলম দিয়ে একটা অ্যাপের স্ক্রিনগুলোর নকশা আঁকছে একটা হাত" onerror="this.parentNode.classList.remove('has-cover');this.remove()"></div>
+        </header>
+
+        <div class="article-layout">
+          <details class="side toc" id="toc" hidden>
+            <summary>এই লেখায়</summary>
+          </details>
+          <div class="prose">
+<p>আপনি একটা প্রম্পট লিখলেন, AI লিখে দিল ২০০ লাইন। চালাতে গিয়ে এরর এল, আপনি এররটা কপি করে আবার দিলেন, এবার চলল। চা ঠান্ডা হওয়ার আগেই অ্যাপ লাইভ।</p>
+
+<p>মনে হয় হাতে জাদুর কাঠি পেয়ে গেছেন। এই ভাবটা থাকে ততদিন, যতদিন কিছু বদলাতে না হয়।</p>
+
+<p class="callout">এই লেখার টার্ফটা বানানো। চিত্রগুলো নড়াচড়া করে, আর যেগুলোর নিচে বাটন আছে সেগুলো এক ধাপ এক ধাপ করে দেখা যায়। হাতে মোটে দুই মিনিট থাকলে ৪ নম্বর অংশের খেলাটা খেলে যান।</p>
+
+<h2 id="1-the-turf-with-three-prices">১. যে টার্ফে এক ম্যাচের তিন দাম</h2>
+
+<p>ধরুন ঢাকায় আপনার এক বন্ধুর ছোট একটা ফুটবল টার্ফ আছে। সে আপনার কাছে একটা বুকিং অ্যাপ চাইল। আপনি নিজের হাতে এক লাইনও লিখছেন না, শুধু একটার পর একটা জিনিস চেয়ে যাচ্ছেন।</p>
+
+<figure class="viz viz-steps" id="fig-turf" data-dur="5000">
+<div class="viz-head"><span class="viz-label">চিত্র ১ // এক দাম, তিন উত্তর</span></div>
+<div class="viz-scroll">
+<svg viewBox="0 0 760 312" role="img" aria-labelledby="fig-turf-t fig-turf-d">
+<title id="fig-turf-t">টার্ফ বুকিং অ্যাপে তিন রকম দাম</title>
+<desc id="fig-turf-d">চার সপ্তাহে চারটা প্রম্পট। পেমেন্টের পেজে ছাত্রের দাম ১,৯০০ টাকা, ইমেইলে ১,৮৯০ আর মালিকের রিপোর্টে ১,৮০০।</desc>
+<defs><marker id="fig-turf-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" fill="#f5c451"/></marker></defs>
+<text class="tm ta" x="16" y="24">আপনি লিখলেন</text>
+<rect class="n-acc" x="16" y="40" width="246" height="92" rx="10"/>
+<text class="t" x="32" y="74" data-text="[&quot;আমার টার্ফের জন্য&quot;, &quot;ছাত্রদের&quot;, &quot;ক্রেতাকে ইমেইলে&quot;, &quot;মালিককে আজকের&quot;]">মালিককে আজকের</text>
+<text class="t" x="32" y="94" data-text="[&quot;একটা বুকিং পেজ বানাও&quot;, &quot;১০% ছাড় দাও&quot;, &quot;দামটা জানাও&quot;, &quot;আয় দেখাও&quot;]">আয় দেখাও</text>
+<text class="t2" x="32" y="118">প্রথমবারেই কাজ করল।</text>
+<text class="t2" x="16" y="176">প্রতিটা আবদারের আলাদা উত্তর।</text>
+<text class="t2" x="16" y="196">কেউ পাশাপাশি রেখে দেখেনি।</text>
+<text class="tm ta" x="346" y="24">অ্যাপ</text>
+<text class="tm" x="744" y="24" text-anchor="end">ছাত্রের দাম</text>
+<rect class="slot-empty" x="346" y="40" width="398" height="76" rx="10"/>
+<g data-on="0+"><rect class="n" x="346" y="40" width="398" height="76" rx="10"/><text class="t" x="364" y="72">পেমেন্টের পেজ</text><text class="t2" x="364" y="95" data-text="[&quot;মাঠ ২,০০০ + বুকিং ফি ১০০&quot;, &quot;মাঠের দামে ১০% ছাড়, তারপর ফি যোগ&quot;, &quot;মাঠের দামে ১০% ছাড়, তারপর ফি যোগ&quot;, &quot;মাঠের দামে ১০% ছাড়, তারপর ফি যোগ&quot;]">মাঠের দামে ১০% ছাড়, তারপর ফি যোগ</text><text class="t" x="726" y="86" text-anchor="end" style="font-size:22px;fill:#e0736d" data-text="[&quot;২,১০০&quot;, &quot;১,৯০০&quot;, &quot;১,৯০০&quot;, &quot;১,৯০০&quot;]" data-fill="[&quot;#f4f3f1&quot;, &quot;#f4f3f1&quot;, &quot;#f4f3f1&quot;, &quot;#e0736d&quot;]">১,৯০০</text></g>
+<rect class="slot-empty" x="346" y="130" width="398" height="76" rx="10"/>
+<g data-on="2+"><rect class="n" x="346" y="130" width="398" height="76" rx="10"/><text class="t" x="364" y="162">নিশ্চিত করার ইমেইল</text><text class="t2" x="364" y="185">আগে ফি যোগ, তারপর সবটায় ১০% ছাড়</text><text class="t" x="726" y="176" text-anchor="end" style="font-size:22px;fill:#e0736d" data-fill="[&quot;#f4f3f1&quot;, &quot;#f4f3f1&quot;, &quot;#f4f3f1&quot;, &quot;#e0736d&quot;]">১,৮৯০</text></g>
+<rect class="slot-empty" x="346" y="220" width="398" height="76" rx="10"/>
+<g data-on="3"><rect class="n" x="346" y="220" width="398" height="76" rx="10"/><text class="t" x="364" y="252">মালিকের রিপোর্ট</text><text class="t2" x="364" y="275">১০% ছাড়, ফি ধরতে ভুলে গেছে</text><text class="t" x="726" y="266" text-anchor="end" style="font-size:22px;fill:#e0736d" data-fill="[&quot;#f4f3f1&quot;, &quot;#f4f3f1&quot;, &quot;#f4f3f1&quot;, &quot;#e0736d&quot;]">১,৮০০</text></g>
+<g data-on="0-1"><path class="flow" d="M266 86 C306 86 306 78 340 78" marker-end="url(#fig-turf-a)"/></g>
+<g data-on="2"><path class="flow" d="M266 86 C306 86 306 168 340 168" marker-end="url(#fig-turf-a)"/></g>
+<g data-on="3"><path class="flow" d="M266 86 C306 86 306 258 340 258" marker-end="url(#fig-turf-a)"/></g>
+</svg>
+</div>
+<div class="viz-ctl" role="group" aria-label="অ্যাপের চার সপ্তাহ"><button type="button" data-go="0" data-note="এক প্রম্পটেই বুকিং পেজ চালু। ফি-সহ এক ম্যাচের দাম ২,১০০ টাকা।" aria-pressed="false">প্রথম দিন</button><button type="button" data-go="1" data-note="ছাত্ররা মাঠের ভাড়ায় ১০% ছাড় পেল। পেমেন্টের পেজে এখন ১,৯০০, আর সেটাই ঠিক।" aria-pressed="false">২য় সপ্তাহ</button><button type="button" data-go="2" data-note="নতুন প্রম্পটে ইমেইল যোগ হলো। AI ছাড়ের হিসাবটা আবার লিখল, আর এবার ফি থেকেও ১০% কেটে দিল। তফাত মোটে ১০ টাকা, তাই কারও চোখে পড়ল না।" aria-pressed="false">৩য় সপ্তাহ</button><button type="button" data-go="3" data-note="মালিকের রিপোর্ট তৃতীয়বার দাম হিসাব করল, আর ফি ধরতে ভুলে গেল। এখন ছাত্রের ইমেইলে ১,৮৯০, কাটা হয়েছে ১,৯০০, আর মালিক দেখছেন ১,৮০০।" aria-pressed="false">৪র্থ সপ্তাহ</button></div>
+<p class="viz-note" aria-live="polite">মালিকের রিপোর্ট তৃতীয়বার দাম হিসাব করল, আর ফি ধরতে ভুলে গেল। এখন ছাত্রের ইমেইলে ১,৮৯০, কাটা হয়েছে ১,৯০০, আর মালিক দেখছেন ১,৮০০।</p>
+<figcaption>মাঠের ভাড়া ২,০০০ টাকা, সঙ্গে বুকিং ফি ১০০। তিনটা স্ক্রিনই ছাত্রদের ছাড় দিচ্ছে, তবে যার যার মতো করে।</figcaption>
+</figure>
+
+<p>আলাদা করে দেখলে কোনো প্রম্পটেই ভুল নেই। যেটা চেয়েছেন, সেটাই পেয়েছেন। মুশকিল হলো, একটা দাম নিয়ে অ্যাপটার এখন তিন রকম মত। আর খবরটা কোনো এরর মেসেজ আপনাকে দেবে না, দেবে বিরক্ত একজন ছাত্র।</p>
+
+<h2 id="2-two-ways-to-write-code">২. কোড লেখার দুই ধরন</h2>
+
+<p>স্ট্যানফোর্ডে সফটওয়্যার ডিজাইন পড়ান জন অস্টারহাউট। এখানে যা ঘটল, তার একটা নাম তিনি দিয়েছেন।</p>
+
+<p><strong>ট্যাকটিক্যাল প্রোগ্রামিং</strong> মানে হাতের কাজটা কোনোমতে চালু করা। একটা ফাংশন কপি করলেন, একটা বাড়তি শর্ত বসালেন, যেটা বুঝলেন না সেটা ঢেকে দিয়ে এগিয়ে গেলেন। সেদিন কোনোটাকেই ক্ষতিকর মনে হয় না।</p>
+
+<p><strong>স্ট্র্যাটেজিক প্রোগ্রামিং</strong> বলে, কোড চলা তো ন্যূনতম শর্ত। আসল চাওয়া এমন একটা ডিজাইন, যেটা পরের বছরও সহজে বদলানো যাবে। তাই পরিষ্কার নাম, সহজ সীমানা আর বেখাপ্পা জায়গা ঠিক করার পেছনে সব সময় একটু বাড়তি সময় দিতে হয়। কতটা বাড়তি? তাঁর লেকচার নোটে লেখা ১০ থেকে ২০ শতাংশ, পাশে একটা প্রশ্নবোধক চিহ্নও আছে।</p>
+
+<figure class="viz" id="fig-curves">
+<div class="viz-head"><span class="viz-label">চিত্র ২ // দুই রেখা</span></div>
+<div class="viz-scroll">
+<svg viewBox="0 0 760 290" role="img" aria-labelledby="fig-curves-t fig-curves-d">
+<title id="fig-curves-t">ট্যাকটিক্যাল কাজ আগে ছোটে, স্ট্র্যাটেজিক কাজ পরে ছাড়িয়ে যায়</title>
+<desc id="fig-curves-d">একটা স্কেচে দুটো রেখা। ট্যাকটিক্যাল রেখা দ্রুত উঠে সমান হয়ে যায়। স্ট্র্যাটেজিক রেখা ধীরে শুরু করে উঠতেই থাকে আর একসময় ছাড়িয়ে যায়।</desc>
+<defs><marker id="fig-curves-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" fill="#f5c451"/></marker></defs>
+<line class="grid-strong" x1="60" y1="256" x2="730" y2="256"/><line class="grid-strong" x1="60" y1="24" x2="60" y2="256"/>
+<text class="t2" x="72" y="34">চালু ফিচার</text><text class="t2" x="730" y="278" text-anchor="end">সময়</text>
+<path class="s2-line a-draw" pathLength="1" d="M60 256 C110 140 230 136 700 122" style="--t:2.2s"/>
+<path class="a-draw" pathLength="1" d="M60 256 C240 212 420 110 700 40" style="--t:2.2s;stroke:#f5c451;stroke-width:2.5;fill:none;stroke-linecap:round"/>
+<line class="guide a-in" x1="409" y1="133" x2="409" y2="256" style="--d:1.9s"/>
+<circle class="visit a-pop" cx="409" cy="132.5" r="7" style="--d:1.8s"/>
+<text class="t2 strong a-in" x="421" y="238" style="--d:2s">এখানেই পাশা উল্টায়</text>
+<text class="t a-in" x="700" y="146" text-anchor="end" style="--d:2.2s;fill:#7fb2ef">ট্যাকটিক্যাল</text>
+<text class="t a-in" x="590" y="44" text-anchor="end" style="--d:2.2s;fill:#ffd572">স্ট্র্যাটেজিক</text>
+<text class="t2 a-in" x="120" y="132" style="--d:0.7s">শুরুর দৌড়</text>
+</svg>
+</div>
+<figcaption>এটা ধারণাটার একটা স্কেচ, মাপা কোনো তথ্য নয়। রেখা দুটো কোথায় কাটবে, সেটা প্রজেক্টের ওপর নির্ভর করে।</figcaption>
+</figure>
+
+<p>শুরুতে ট্যাকটিক্যাল কাজ সত্যিই দ্রুত এগোয়, লোভটা সেখানেই। দাম দিতে হয় পরে, আর একটু একটু করে। তাই ঠিক কোন দিন গোলমালটা শুরু হলো, আঙুল তুলে দেখানো যায় না।</p>
+
+<h2 id="3-why-vibe-coding-leans-one-way">৩. ভাইব কোডিং কেন এক দিকে হেলে থাকে</h2>
+
+<p>“ভাইব কোডিং” নামটা আন্দ্রেই কারপাথির দেওয়া, ২০২৫ সালের ফেব্রুয়ারিতে। তাঁর বর্ণনায় এটা হলো পুরোপুরি ভাইবে গা ভাসিয়ে দেওয়া, কোড বলে যে কিছু আছে সেটাই ভুলে যাওয়া। এটা আসলে ট্যাকটিক্যাল প্রোগ্রামিংই, শুধু ইঞ্জিনটা অনেক বড়। আর বড় ইঞ্জিনে পুরোনো কিছু সমস্যা আরও বেড়ে যায়।</p>
+
+<ul>
+  <li>“চালু করে দাও” যদি পুরো অনুরোধ হয়, তাহলে AI এমন একটা শর্ত বসিয়ে দিতে পারে যাতে ক্র্যাশটা আর দেখা যায় না, অথচ বাগটা জায়গাতেই থাকে।</li>
+  <li>যে অ্যাসিস্ট্যান্ট আপনার পুরো প্রজেক্ট দেখেনি, সে খুশি মনে তারিখ দেখানোর দ্বিতীয় একটা ফাংশন লিখবে, তারপর তৃতীয়টা।</li>
+  <li>বোঝার আগেই নতুন কোড এসে যায়। তাই কিছু ভাঙলে শুরু করতে হয় একদম শূন্য থেকে।</li>
+  <li>AI আপনার আগের কোড পড়ে সাধারণত সেই ধাঁচেই লিখে যায়। অগোছালো প্রজেক্ট তাকে অগোছালো হতেই শেখায়।</li>
+</ul>
+
+<h2 id="4-patch-it-or-plan-it">৪. জোড়াতালি, নাকি ভেবে করা</h2>
+
+<p>এবার আপনার পালা। টার্ফের মালিকের ছয়টা আবদার আছে, প্রতিটা কীভাবে করবেন সেটা আপনি ঠিক করবেন।</p>
+
+<p>প্রতিটা আবদারে এক ঘণ্টার কাজ। <strong>ভেবে করলে</strong> কোড কোথায় থাকবে সেটা ঠিক করতে আরও ১২ মিনিট যায়। <strong>জোড়াতালি দিলে</strong> ওই ১২ মিনিট বাঁচে, কিন্তু পেছনে একটা জঞ্জাল থেকে যায়। সেটা সামলে চলতে হয় বলে পরের প্রতিটা কাজে ১০ মিনিট করে বেশি লাগে।</p>
+
+<style>
+.vibe-top { min-height: 262px; }
+.vibe-ask small { display: block; font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.04em; color: var(--text-tertiary); }
+.vibe-ask strong { display: block; font-size: 21px; font-weight: 700; line-height: 1.35; letter-spacing: -0.01em; }
+.vibe-pick { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+.vibe-pick button { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; text-align: left; border: 1px solid var(--border-medium); border-radius: var(--r-lg); background: var(--bg-surface); cursor: pointer; transition: border-color var(--dur-fast), background-color var(--dur-fast), transform var(--dur-fast); }
+.vibe-pick button:active { transform: scale(0.98); }
+.vibe-pick [data-do="patch"]:hover { border-color: #3987e5; background: rgba(57, 135, 229, 0.08); }
+.vibe-pick [data-do="plan"]:hover { border-color: var(--accent); background: var(--accent-subtle); }
+.vibe-pick b { font-size: 17px; font-weight: 700; line-height: 1.3; }
+.vibe-pick [data-do="patch"] b, .vibe .v-tag.x { color: #7fb2ef; } .vibe-pick [data-do="plan"] b, .vibe .v-tag.o { color: var(--accent-bright); }
+.vibe-how { flex: 1; margin-bottom: 8px; font-size: 14px; line-height: 1.5; color: #b3b2b0; }
+.vibe-cost { display: grid; grid-template-columns: auto 1fr; gap: 0 12px; padding-top: 8px; border-top: 1px solid var(--border-subtle); font-size: 14px; line-height: 1.6; color: var(--text-primary); font-variant-numeric: tabular-nums; }
+.vibe-cost i { font-style: normal; color: var(--text-tertiary); } .vibe-cost .bad { color: #ef928d; }
+.prose .vibe-say { min-height: 3.3em; margin: 14px 0 0; font-size: 15px; line-height: 1.65; color: var(--text-primary); }
+.vibe-end { outline: none; }
+.vibe-end strong { display: block; font-size: 21px; font-weight: 700; line-height: 1.35; letter-spacing: -0.01em; }
+.prose .vibe-end p { margin-top: 6px; font-size: 15px; line-height: 1.6; }
+.vibe-race { display: grid; grid-template-columns: auto 1fr auto; gap: 14px 14px; align-items: center; margin-top: 16px; font-size: 14px; line-height: 1.3; color: #b3b2b0; }
+.vibe-race i { display: block; height: 28px; width: calc(var(--w) * 1%); border-radius: 4px; background: #5b5a57; }
+.vibe-race b { font-weight: 600; text-align: right; color: var(--text-primary); font-variant-numeric: tabular-nums; }
+.vibe-race .you { color: var(--text-primary); font-weight: 600; } .vibe-race i.you { background: #3d9e5c; }
+.vibe-list { display: grid; gap: 10px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border-subtle); }
+.vibe-row { display: grid; grid-template-columns: 178px 1fr 92px; gap: 4px 12px; align-items: center; font-size: 14px; line-height: 1.35; color: var(--text-primary); }
+.vibe-row { min-height: 42px; } .vibe-row.todo { color: #8c8b89; } .vibe-row.todo .v-tag { display: none; }
+.vibe-row .v-tag { display: block; font-size: 12px; }
+.vibe-row > b { text-align: right; font-weight: 500; font-variant-numeric: tabular-nums; }
+.vibe-bar { display: flex; height: 24px; border-radius: 5px; background: rgba(255, 255, 255, 0.035); overflow: hidden; }
+.vibe-bar i { display: grid; place-items: center; width: 0; overflow: hidden; font-style: normal; font-family: var(--font-mono); font-size: 11px; font-weight: 600; color: #14120b; white-space: nowrap; transition: width 0.45s var(--ease-out); }
+.vibe .v-work { background: #5b5a57; } .vibe .v-plan { background: var(--accent); } .vibe .v-drag { background: #e0736d; }
+.prose .vibe-key { display: flex; flex-wrap: wrap; gap: 2px 18px; margin-top: 14px; padding: 0; list-style: none; }
+.prose .vibe-key li { padding: 0; font-size: 13px; line-height: 1.6; color: #b3b2b0; }
+.prose .vibe-key li::before { content: none; }
+.vibe-key i { display: inline-block; width: 10px; height: 10px; margin-right: 6px; border-radius: 3px; }
+.vibe .viz-ctl { align-items: center; } .vibe .viz-ctl span { margin-right: 4px; font-size: 13px; color: var(--text-tertiary); }
+.vibe-nav { display: flex; flex: none; gap: 6px; } .vibe-nav button:disabled { visibility: hidden; }
+html:not(.js) .vibe { display: none; }
+@media (max-width: 560px) {
+  .vibe-top { min-height: 330px; }
+  .vibe-pick { gap: 8px; } .vibe-pick button { padding: 12px; } .vibe-how, .vibe-cost { font-size: 13px; } .vibe-cost { gap: 0 8px; }
+  .vibe-list { gap: 8px; } .vibe-row { grid-template-columns: 1fr auto; gap: 3px 12px; min-height: 0; } .vibe-row .vibe-bar { grid-column: 1 / -1; order: 3; height: 17px; } .vibe-row .v-tag { display: inline; margin-left: 8px; }
+  .vibe-race { gap: 14px 10px; font-size: 13px; }
+}
+</style>
+<figure class="viz vibe" id="vibe-lab">
+<div class="viz-head"><span class="viz-label">চিত্র ৩ // জোড়াতালি, নাকি ভেবে করা</span><span class="vibe-nav"><button type="button" class="viz-replay" data-undo>এক ধাপ পেছনে</button><button type="button" class="viz-replay" data-reset>নতুন করে শুরু</button></span></div>
+<div class="vibe-top">
+<div class="vibe-play">
+<div class="vibe-ask"><small></small><strong></strong></div>
+<div class="vibe-pick">
+<button type="button" data-do="patch"><b>জোড়াতালি দিন</b><span class="vibe-how"></span><span class="vibe-cost"><i>এখন</i><span data-now></span><i>পরে</i><span data-later></span></span></button>
+<button type="button" data-do="plan"><b>আগে ভেবে নিন</b><span class="vibe-how"></span><span class="vibe-cost"><i>এখন</i><span data-now></span><i>পরে</i><span data-later></span></span></button>
+</div>
+<p class="vibe-say" aria-live="polite"></p>
+</div>
+<div class="vibe-end" tabindex="-1" hidden><strong></strong><p></p><div class="vibe-race"></div></div>
+</div>
+<div class="vibe-list"></div>
+<ul class="vibe-key">
+<li><i class="v-work"></i>আসল কাজ</li>
+<li><i class="v-plan"></i>আগে ভাবার সময়</li>
+<li><i class="v-drag"></i>পুরোনো জোড়াতালি সামলানো</li>
+</ul>
+<div class="viz-ctl">
+<span>নিজে না খেলে দেখতে চাইলে</span><button type="button" data-watch="xxxxxx">সব জোড়াতালি</button><button type="button" data-watch="oooooo">সব ভেবে</button><button type="button" data-watch="ooooxx">চারটা ভেবে, শেষ দুটো জোড়াতালি</button>
+</div>
+<figcaption>সময়গুলো আমার ধরে নেওয়া, কোনো গবেষণার ফল নয়। ধারণাটা যাতে চোখে দেখা যায়, শুধু সে জন্যই।</figcaption>
+</figure>
+<script type="application/json" id="vibe-lab-text">
+{
+"asks": [
+["অনলাইনে বুকিং", "সবকিছু এক ফাইলে বসিয়ে দিন।", "বুকিং কোথায় থাকবে আর দাম কোথায় থাকবে, আগে ঠিক করুন।"],
+["ছাত্রদের ছাড়", "ছাড়ের হিসাবটা পেমেন্টের পেজেই লিখে ফেলুন।", "ছাড়টা দামের মডিউলে রাখুন।"],
+["bKash-এ পেমেন্ট", "পেমেন্টের কোড ওই পেজেই পেস্ট করুন।", "পেমেন্টের জন্য আলাদা মডিউল বানান।"],
+["ইমেইলে রসিদ", "ইমেইলের ভেতরে দামটা আবার হিসাব করুন।", "দামটা দামের মডিউল থেকে নিন।"],
+["ছুটির দিনের দাম", "যেখানে লাগে সেখানে একটা বাড়তি শর্ত বসান।", "দামের মডিউলে ছুটির দিনের নিয়ম যোগ করুন।"],
+["এক সপ্তাহের ঈদ অফার", "হাতে লিখে দিন, পরের সপ্তাহে মুছে ফেলবেন।", "অফার চালানোর পুরো একটা ব্যবস্থা বানান।"]
+],
+"count": "মালিকের আবদার {n} / {all}", "h": "ঘণ্টা", "m": "মি.",
+"later": "+{t}, সামনের {left}টা কাজ মিলিয়ে", "laterOne": "শেষ কাজটায় +১০ মি.", "laterNone": "কিছু না, এটাই শেষ কাজ", "laterPlan": "বাড়তি কিছু না",
+"patched": "জোড়াতালি", "planned": "ভেবে করা",
+"start": "একটা বেছে নিন। নিচের তালিকায় দেখবেন সময়টা কোথায় গেল।",
+"saidPatch": "১২ মিনিট বাঁচল, কিন্তু পরের কাজে এখন {d} মিনিট বেশি লাগবে।",
+"saidPlan": "১২ মিনিট বেশি গেল, তবে এর জন্য পরের কাজে বাড়তি সময় লাগবে না।",
+"saidPlanOld": "১২ মিনিট বেশি গেল, নতুন জঞ্জালও জমল না। তবে পুরোনো জোড়াতালির জন্য পরের কাজে {d} মিনিট বেশি লাগবেই।",
+"end": "আপনার লাগল {t}", "you": "আপনি", "allPatch": "সব জোড়াতালি", "allPlan": "সব ভেবে",
+"endPatch": "প্রথম তিনটা কাজে আপনিই এগিয়ে ছিলেন। তারপর পুরোনো জোড়াতালি চেপে বসল, আর শেষ কাজটায় ৫০ মিনিট গেছে শুধু সেগুলো সামলাতে।",
+"endPlan": "প্রতিটা কাজে সমান সময় লেগেছে, প্রথমটাতেও, শেষটাতেও। একটু বাকি আছে, শেষ দুটো জোড়াতালি দিয়ে দেখুন তো কী হয়।",
+"endBest": "এর চেয়ে কম সময়ে হয় না। শেষের জোড়াতালিগুলোর পরে আর তেমন কাজ নেই, তাই সেগুলোর দামও প্রায় দিতে হয়নি।",
+"endWin": "সব ভেবে করার চেয়েও {t} কম। শেষের দিকের জোড়াতালি সস্তা পড়ে, কারণ তার পরে কাজ কম।",
+"endLose": "সব ভেবে করার চেয়ে {t} বেশি। শুরুর জোড়াতালিগুলোই সবচেয়ে দামি, কারণ পরের প্রতিটা কাজে সেগুলোর দাম দিতে হয়।",
+"endSame": "সব ভেবে করলেও ঠিক এতটাই লাগত।"
+}
+</script>
+<script defer src="/js/vibe-lab.js?v=1798622875"></script>
+
+
+<p>ছয়টাই জোড়াতালি দিলে লাগে ৮ ঘণ্টা ৩০ মিনিট, ছয়টাই ভেবে করলে ৭ ঘণ্টা ১২ মিনিট। মজার ব্যাপার হলো, প্রথম তিনটা কাজ পর্যন্ত জোড়াতালিই এগিয়ে ছিল। আর আমরা বেশির ভাগ মানুষ ঠিক ওই সময়েই ধরে নিই, এভাবেই চলবে।</p>
+
+<p>এবার শেষেরটা চালিয়ে দেখুন, যেখানে চারটা ভেবে আর দুটো জোড়াতালি দিয়ে করা। লাগে ৬ ঘণ্টা ৫৮ মিনিট, দুটোর চেয়েই কম। জোড়াতালির দাম দিতে হয় তখনই, যখন তার পরে আরও কিছু বানানোর থাকে। ঈদের অফারটা সবার শেষে, এক সপ্তাহ পরে মুছেও যাবে, তাই ওটায় জোড়াতালি দেওয়াই ঠিক সিদ্ধান্ত।</p>
+
+<h2 id="5-keep-the-speed-and-the-decisions">৫. গতি থাকুক, সিদ্ধান্তও থাকুক</h2>
+
+<p>তাই বলে আবার হাতে টাইপ করার গতিতে ফিরতে হবে না। কোড AI-ই লিখুক, সিদ্ধান্তগুলো আপনার হাতে থাকুক। আর সবচেয়ে কাজের সিদ্ধান্তটা সাধারণত এই, কোন জিনিসটা কোথায় থাকবে।</p>
+
+<figure class="viz viz-steps" id="fig-module" data-dur="4600">
+<div class="viz-head"><span class="viz-label">চিত্র ৪ // দামের একটাই ঠিকানা</span></div>
+<div class="viz-scroll">
+<svg viewBox="0 0 760 296" role="img" aria-labelledby="fig-module-t fig-module-d">
+<title id="fig-module-t">তিনটা স্ক্রিন একটাই প্রাইসিং মডিউলকে জিজ্ঞেস করে</title>
+<desc id="fig-module-d">শুরুতে প্রতিটা স্ক্রিন নিজে দাম হিসাব করে। পরে তিনটাই একটা প্রাইসিং মডিউলকে জিজ্ঞেস করে, আর ছাড় বদলাতে হয় একবারই।</desc>
+<defs><marker id="fig-module-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" fill="#f5c451"/></marker></defs>
+<text class="tm ta" x="16" y="24">স্ক্রিনগুলো</text>
+<text class="tm ta" x="480" y="24">দাম কে জানে</text>
+<rect class="n" x="16" y="40" width="330" height="70" rx="10"/><text class="t" x="34" y="69">পেমেন্টের পেজ</text>
+<text class="t2" x="34" y="91" data-text="[&quot;মাঠের দামে ১০% ছাড়, তারপর ফি যোগ&quot;, &quot;প্রাইসিং মডিউলকে জিজ্ঞেস করে&quot;, &quot;প্রাইসিং মডিউলকে জিজ্ঞেস করে&quot;]">প্রাইসিং মডিউলকে জিজ্ঞেস করে</text>
+<text class="t" x="328" y="83" text-anchor="end" style="font-size:20px;fill:#7cc896" data-text="[&quot;১,৯০০&quot;, &quot;১,৯০০&quot;, &quot;১,৮০০&quot;]" data-fill="[&quot;#e0736d&quot;, &quot;#7cc896&quot;, &quot;#7cc896&quot;]">১,৮০০</text>
+<g data-on="1+"><path class="flow" d="M476 161 C410 161 414 75 352 75" marker-end="url(#fig-module-a)"/></g>
+<rect class="n" x="16" y="126" width="330" height="70" rx="10"/><text class="t" x="34" y="155">নিশ্চিত করার ইমেইল</text>
+<text class="t2" x="34" y="177" data-text="[&quot;আগে ফি যোগ, তারপর সবটায় ১০% ছাড়&quot;, &quot;প্রাইসিং মডিউলকে জিজ্ঞেস করে&quot;, &quot;প্রাইসিং মডিউলকে জিজ্ঞেস করে&quot;]">প্রাইসিং মডিউলকে জিজ্ঞেস করে</text>
+<text class="t" x="328" y="169" text-anchor="end" style="font-size:20px;fill:#7cc896" data-text="[&quot;১,৮৯০&quot;, &quot;১,৯০০&quot;, &quot;১,৮০০&quot;]" data-fill="[&quot;#e0736d&quot;, &quot;#7cc896&quot;, &quot;#7cc896&quot;]">১,৮০০</text>
+<g data-on="1+"><path class="flow" d="M476 161 C410 161 414 161 352 161" marker-end="url(#fig-module-a)"/></g>
+<rect class="n" x="16" y="212" width="330" height="70" rx="10"/><text class="t" x="34" y="241">মালিকের রিপোর্ট</text>
+<text class="t2" x="34" y="263" data-text="[&quot;১০% ছাড়, ফি ধরতে ভুলে গেছে&quot;, &quot;প্রাইসিং মডিউলকে জিজ্ঞেস করে&quot;, &quot;প্রাইসিং মডিউলকে জিজ্ঞেস করে&quot;]">প্রাইসিং মডিউলকে জিজ্ঞেস করে</text>
+<text class="t" x="328" y="255" text-anchor="end" style="font-size:20px;fill:#7cc896" data-text="[&quot;১,৮০০&quot;, &quot;১,৯০০&quot;, &quot;১,৮০০&quot;]" data-fill="[&quot;#e0736d&quot;, &quot;#7cc896&quot;, &quot;#7cc896&quot;]">১,৮০০</text>
+<g data-on="1+"><path class="flow" d="M476 161 C410 161 414 247 352 247" marker-end="url(#fig-module-a)"/></g>
+<g data-on="0"><rect class="untrusted" x="480" y="86" width="264" height="150" rx="12"/><text class="t" x="500" y="152">নির্দিষ্ট করে কেউ না</text><text class="t2" x="500" y="176">যার যার হিসাব তার তার কাছে।</text></g>
+<g data-on="1+"><rect class="n-acc" x="480" y="86" width="264" height="150" rx="12"/><text class="t big" x="500" y="118">প্রাইসিং মডিউল</text><text class="t2" x="500" y="144">মাঠ ২,০০০</text><text class="t2 strong" x="500" y="168" data-text="[&quot;ছাত্রদের ছাড় ১০%&quot;, &quot;ছাত্রদের ছাড় ১০%&quot;, &quot;ছাত্রদের ছাড় ১৫%&quot;]" data-fill="[&quot;#f4f3f1&quot;, &quot;#f4f3f1&quot;, &quot;#ffd572&quot;]">ছাত্রদের ছাড় ১৫%</text><text class="t2" x="500" y="192">বুকিং ফি ১০০, এতে ছাড় নেই</text><text class="t2" x="500" y="220" data-text="[&quot;&quot;, &quot;এখন সব স্ক্রিনে একই দাম&quot;, &quot;এক ফাইলে এক লাইন বদলেছে&quot;]">এক ফাইলে এক লাইন বদলেছে</text></g>
+</svg>
+</div>
+<div class="viz-ctl" role="group" aria-label="তিন কপি থেকে এক মডিউল"><button type="button" data-go="0" data-note="প্রতিটা স্ক্রিনের কাছে নিয়মটার নিজস্ব কপি আছে। ছাড় বদলাতে হলে তিনটাই খুঁজে বের করতে হবে।" aria-pressed="false">তিনটা কপি</button><button type="button" data-go="1" data-note="নিয়মটা এক জায়গায় চলে এল, স্ক্রিনগুলো শুধু উত্তরটা চায়। তিনটাতেই এখন ১,৯০০।" aria-pressed="false">একটা মডিউল</button><button type="button" data-go="2" data-note="মালিক ছাড় ১৫% করতে চান। আপনি একটা লাইন বদলালেন, আর সব স্ক্রিনে দাম হয়ে গেল ১,৮০০।" aria-pressed="false">এবার বদলান</button></div>
+<p class="viz-note" aria-live="polite">মালিক ছাড় ১৫% করতে চান। আপনি একটা লাইন বদলালেন, আর সব স্ক্রিনে দাম হয়ে গেল ১,৮০০।</p>
+<figcaption>দাম কীভাবে হিসাব হয় স্ক্রিনগুলো তা জানে না, জানার দরকারও নেই।</figcaption>
+</figure>
+
+<p>এর জন্য যে প্রম্পট লাগে, সেটা আলসেমির প্রম্পটের চেয়ে সামান্যই বড়।</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>আগে     ছাড় যোগ করো।
+
+পরে      ছাড়টা প্রাইসিং মডিউলের ভেতরে যোগ করো, যাতে আর কোনো ফাইল
+         দাম হিসাব না করে। আগে আমাকে প্ল্যানটা দেখাও।
+</code></pre></div></div>
+
+<p>কয়েকটা অভ্যাসেই বেশির ভাগ কাজ হয়ে যায়।</p>
+
+<ol class="steps">
+  <li><strong>প্রম্পটের আগে ভাগগুলো ঠিক করুন।</strong> মূল মডিউল কোনগুলো, আর কোনটা কী নিজের কাছে রাখবে, সেটা জেনে নিন।</li>
+  <li><strong>ছোট ছোট বদল চান।</strong> যে ডিফ পড়ে শেষ করা যায়, সেটাকে না-ও বলা যায়।</li>
+  <li><strong>যা লাইভ করছেন, পড়ে দেখুন।</strong> কোনো অংশ নিজে বোঝাতে না পারলে AI-কে বোঝাতে বলুন, তারপর আরও সহজ করে লিখতে বলুন।</li>
+  <li><strong>টেস্ট চান, তারপর টেস্টগুলোও পড়ুন।</strong> অ্যাপের যা করার কথা, টেস্টের কাজ সেটা যাচাই করা। কিছু টেস্ট শুধু কোড যা করছে সেটাই আওড়ায়।</li>
+  <li><strong>গরম গরম গুছিয়ে ফেলুন।</strong> ফিচারটা চালু হলেই জিজ্ঞেস করুন, একই হিসাব কোথায় কোথায় দুবার লেখা আছে আর কোনটা বাদ দেওয়া যায়।</li>
+</ol>
+
+<h2 id="6-when-pure-vibes-are-fine">৬. যখন শুধু ভাইবই যথেষ্ট</h2>
+
+<p>ছুটির দিনের প্রোটোটাইপ, একবার চালানোর স্ক্রিপ্ট, সোমবারে মুছে ফেলবেন এমন ডেমো। এসবে মন খুলে জোড়াতালি দিন। কারপাথি নিজেই লিখেছেন, ফেলে দেওয়ার মতো উইকেন্ড প্রজেক্টের জন্য এই ধরনটা “not too bad”, মানে মন্দ নয়। খেলার ঈদ অফারটাও একই কথা বলে।</p>
+
+<p>চোখ রাখতে হবে সেই প্রোটোটাইপটার দিকে, যেটা আর ফেলা হয় না। প্রথমে একজন সত্যিকারের ব্যবহারকারী আসে, তারপর দশজন। এটাই যে এখন প্রোডাক্ট, সেই সিদ্ধান্ত কবে নেওয়া হলো কেউ মনে করতে পারে না।</p>
+
+<h2 id="7-if-youre-building-something-to-keep">৭. যদি টিকিয়ে রাখার মতো কিছু বানান</h2>
+
+<p>প্রোডাক্টের কাজ কখনো শেষ হয় না। মানুষ নতুন কিছু চায়, পরিকল্পনাও বদলায়। তাই প্রথম সংস্করণ কত তাড়াতাড়ি বানালেন তার চেয়ে বড় প্রশ্ন, দশ নম্বর সংস্করণটা কতটা নিশ্চিন্তে বানাতে পারবেন।</p>
+
+<p>আপনার প্রতিযোগীদের হাতেও একই AI টুল আছে, তাই শুধু গতি দিয়ে বেশি দিন আলাদা থাকা যাবে না। যে কোডবেস এখনো বদলানো যায়, সেটা দিয়ে হয়তো যাবে। তা ছাড়া কোড পরিষ্কার থাকলে AI-কে আন্দাজও কম করতে হয়, তাই যত্নটুকু ভালো উত্তর হয়ে ফিরে আসে।</p>
+
+<p>আর পেমেন্টে গোলমাল হলে “ওই অংশটা AI লিখেছে” কথাটা কোনো ক্রেতাই মানবেন না।</p>
+
+<div class="key-idea">
+  <span class="key-label">সহজ কথায়</span>
+  <p>AI কোড লেখা সস্তা করে দিয়েছে। খারাপ কোড নিয়ে বাস করার খরচ আগের মতোই আছে।</p>
+</div>
+
+<h2 id="8-rules-you-can-paste">৮. এই নিয়মগুলো বসিয়ে দিন</h2>
+
+<p>আপনার AI টুলের প্রজেক্ট নির্দেশনায় এগুলো রেখে দিন, তাহলে প্রতিটা সেশনেই থাকবে। Claude Code-এ ফাইলটার নাম <code class="language-plaintext highlighter-rouge">CLAUDE.md</code>। নিয়মগুলো ইংরেজিতেই রাখলাম, যাতে সরাসরি কপি করা যায়।</p>
+
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Before writing code, say whether this task is tactical (a throwaway
+experiment) or strategic (part of the product). If you are not sure, ask me.
+
+For strategic work
+<span class="p">-</span> Show me a short plan first.
+<span class="p">-</span> Reuse the code we already have.
+<span class="p">-</span> Keep each change small enough to review.
+<span class="p">-</span> Fix the root cause and add tests.
+<span class="p">-</span> Tell me about any shortcut you took.
+
+For tactical work
+<span class="p">-</span> Move fast.
+<span class="p">-</span> Keep it separate from the product code.
+<span class="p">-</span> Label it as temporary.
+</code></pre></div></div>
+
+<h2 id="final-thoughts">শেষ কথা</h2>
+
+<p>দৌড়ের কাজটা অ্যাসিস্ট্যান্টকেই দিন। ওটা সে দারুণ পারে, পাল্লা দিতে গেলে আপনি এমনিতেও হারবেন। আপনার ভাগের কাজ হলো দামটা কোথায় থাকে, সেটা জানা।</p>
+
+<p>পরের বদলটা মেনে নেওয়ার আগে নিজেকে একবার জিজ্ঞেস করুন, এক মাস পরে এর ওপর নতুন কিছু বানাতে আপনার ভালো লাগবে তো? উত্তর যদি না হয়, তাহলে পরের প্রম্পটটা আপনি পেয়ে গেছেন।</p>
+
+<h2 id="references">তথ্যসূত্র</h2>
+
+<ul>
+  <li>Ousterhout, J. (2021). <em>A Philosophy of Software Design</em>, 2nd edition. <a href="https://web.stanford.edu/~ouster/cgi-bin/book.php">web.stanford.edu</a></li>
+  <li>Ousterhout, J. (2018). <em>Working Isn’t Good Enough.</em> CS 190 lecture notes, Stanford. <a href="https://web.stanford.edu/~ouster/cgi-bin/cs190-winter18/lecture.php?topic=working">web.stanford.edu</a></li>
+  <li>Karpathy, A. (2025). যে পোস্টে “vibe coding” নামটা প্রথম আসে। <a href="https://x.com/karpathy/status/1886192184808149383">x.com</a></li>
+  <li>Willison, S. (2025). <em>Not all AI-assisted programming is vibe coding (but vibe coding rocks).</em> <a href="https://simonwillison.net/2025/Mar/19/vibe-coding/">simonwillison.net</a></li>
+</ul>
+
+          </div>
+          <aside class="side side-posts" aria-labelledby="side-posts-title">
+            <h2 id="side-posts-title">আরও লেখা</h2>
+            <a href="/bn/blog/prompt-injection-explained/">AI-কে কেউ হ্যাক করেনি, শুধু ভদ্রভাবে বলেছিল</a>
+            <a href="/bn/blog/model-context-protocol-explained/">মডেল কনটেক্সট প্রোটোকল, সহজ করে: AI অ্যাপ কীভাবে টুল আর ডেটার সঙ্গে যুক্ত হয়</a>
+            <a href="/bn/blog/graph-neural-networks-explained/">গ্রাফ নিউরাল নেটওয়ার্ক, সহজ করে: একটি নোড কীভাবে প্রতিবেশীদের কাছ থেকে শেখে</a>
+            <a href="/bn/blog/evaluating-rag-without-a-lab/">ল্যাব ছাড়াই RAG মূল্যায়ন: রিগ্রেশন ধরার একটি হার্নেস</a>
+            <a href="/bn/blog/supervised-fine-tuning-llms/">LLM-এর সুপারভাইজড ফাইন-টিউনিং: লস ফাংশন থেকে LoRA পর্যন্ত</a>
+            <a href="/bn/blog/production-rag-on-postgresql-with-pgvector/">PostgreSQL-এ প্রোডাকশন RAG: pgvector দিয়ে একটি টেকনিক্যাল ডিপ ডাইভ</a>
+          </aside>
+        </div>
+
+        <footer class="article-foot">
+          <ul class="tag-list"><li>ভাইব কোডিং</li><li>সফটওয়্যার ডিজাইন</li><li>AI কোডিং</li><li>Claude Code</li><li>ক্লিন কোড</li></ul>
+          <nav class="post-nav" aria-label="আরও লেখা">
+            <a href="/bn/blog/prompt-injection-explained/" class="post-nav-prev"><small>আগের লেখা</small><strong>AI-কে কেউ হ্যাক করেনি, শুধু ভদ্রভাবে বলেছিল</strong></a>
+          </nav>
+        </footer>
+    </article>
+    <section class="section band">
+      <div class="section-head">
+        <h2 class="section-title">আরও লেখা</h2>
+        <a href="/bn/blog/" class="btn">সব লেখা<svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </div>
+      <div class="post-grid">
+        <a href="/bn/blog/model-context-protocol-explained/" class="post-card" data-cat="LLM">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=1600&auto=format&fit=crop" alt="একটি প্যাচ প্যানেলের নম্বর দেওয়া পোর্টে লাগানো নীল আর ধূসর নেটওয়ার্ক কেবল: প্রতিটি সংযোগের জন্য একই মাপের সকেট" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">LLM</span><span><time datetime="2026-11-29T00:00:00+06:00">২৯ নভেম্বর, ২০২৬</time> · ৩৬ মিনিটের পড়া</span></p>
+          <h3>মডেল কনটেক্সট প্রোটোকল, সহজ করে: AI অ্যাপ কীভাবে টুল আর ডেটার সঙ্গে যুক্ত হয়</h3>
+        </a>
+
+        <a href="/bn/blog/graph-neural-networks-explained/" class="post-card" data-cat="মেশিন লার্নিং">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1600&auto=format&fit=crop" alt="কক্ষপথ থেকে দেখা রাতের পৃথিবী, মহাদেশজুড়ে শহরের আলো যেন একটি নেটওয়ার্কের নোড আর এজের মতো একে অপরের সঙ্গে জুড়ে আছে" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">মেশিন লার্নিং</span><span><time datetime="2026-11-28T00:00:00+06:00">২৮ নভেম্বর, ২০২৬</time> · ৩০ মিনিটের পড়া</span></p>
+          <h3>গ্রাফ নিউরাল নেটওয়ার্ক, সহজ করে: একটি নোড কীভাবে প্রতিবেশীদের কাছ থেকে শেখে</h3>
+        </a>
+
+        <a href="/bn/blog/evaluating-rag-without-a-lab/" class="post-card" data-cat="LLM">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1508437239324-d3cba279d4d0?q=80&w=1600&auto=format&fit=crop" alt="গাঢ় পাথরের ওপর রাখা নিখুঁত মাপার যন্ত্রের সাদাকালো ক্লোজ-আপ, খোদাই করা ডিগ্রির দাগসহ একটি স্টিলের প্রোট্র্যাক্টর" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">LLM</span><span><time datetime="2026-11-24T00:00:00+06:00">২৪ নভেম্বর, ২০২৬</time> · ২২ মিনিটের পড়া</span></p>
+          <h3>ল্যাব ছাড়াই RAG মূল্যায়ন: রিগ্রেশন ধরার একটি হার্নেস</h3>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  
+  <footer class="footer frame">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <strong>Masruk Habib</strong>
+        <p>ঢাকার একজন কম্পিউটার ইঞ্জিনিয়ার ও উদ্যোক্তা। ডেটাকে সিদ্ধান্তে, আর মডেলকে বাস্তব প্রভাবে রূপ দিই।</p>
+        <span class="status">সহযোগিতার জন্য প্রস্তুত</span>
+      </div>
+      <div class="footer-col">
+        <h2>পাতাগুলো</h2>
+        <ul>
+          <li><a href="/#about">পরিচিতি</a></li>
+          <li><a href="/#experience">অভিজ্ঞতা</a></li>
+          <li><a href="/#projects">প্রজেক্ট</a></li>
+          <li><a href="/#research">গবেষণা</a></li>
+          <li><a href="/#skills">দক্ষতা</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>আরও</h2>
+        <ul>
+          <li><a href="/bn/blog/">লেখালেখি</a></li>
+          <li><a href="/assets/cv/Masruk-Habib-Resume.pdf?v=a33d3fdc" target="_blank" rel="noopener">CV ডাউনলোড</a></li>
+          <li><a href="/#contact">যোগাযোগ</a></li>
+          
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>অন্য কোথাও</h2>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/masruk-habib" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://x.com/masruk_habib" target="_blank" rel="noopener">X</a></li>
+          <li><a href="https://github.com/MasrukHabib" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://scholar.google.com/citations?user=9EaXFYcAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://public.tableau.com/app/profile/masruk.habib" target="_blank" rel="noopener">Tableau Public</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> Masruk Habib</p>
+      <p>ঢাকা, বাংলাদেশ</p>
+    </div>
+  </footer>
+
+
+  <script src="/js/main.js?v=1798622875"></script>
+  <script src="/js/blog.js?v=1798622875"></script>
+  <script data-goatcounter="https://masruk.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

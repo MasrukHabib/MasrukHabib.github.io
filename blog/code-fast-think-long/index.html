@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0b0b" />
+  <script>document.documentElement.classList.add("js")</script>
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Code Fast, Think Long | Masruk Habib</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Code Fast, Think Long" />
+<meta name="author" content="Masruk Habib" />
+<meta property="og:locale" content="en" />
+<meta name="description" content="A short, plain-language guide to tactical and strategic vibe coding with animated figures and a playable game. Covers why quick AI fixes pile up, how John Ousterhout’s idea of strategic programming fits AI coding, when throwaway code is fine, and project rules to paste into Claude Code or any AI tool." />
+<meta property="og:description" content="A short, plain-language guide to tactical and strategic vibe coding with animated figures and a playable game. Covers why quick AI fixes pile up, how John Ousterhout’s idea of strategic programming fits AI coding, when throwaway code is fine, and project rules to paste into Claude Code or any AI tool." />
+<link rel="canonical" href="https://masrukhabib.github.io/blog/code-fast-think-long/" />
+<meta property="og:url" content="https://masrukhabib.github.io/blog/code-fast-think-long/" />
+<meta property="og:site_name" content="Masruk Habib" />
+<meta property="og:image" content="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?q=80&w=1600&auto=format&fit=crop" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-30T00:00:00+06:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?q=80&w=1600&auto=format&fit=crop" />
+<meta property="twitter:title" content="Code Fast, Think Long" />
+<meta name="twitter:site" content="@masruk_habib" />
+<meta name="twitter:creator" content="@masruk_habib" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Masruk Habib"},"dateModified":"2026-12-30T00:00:00+06:00","datePublished":"2026-12-30T00:00:00+06:00","description":"A short, plain-language guide to tactical and strategic vibe coding with animated figures and a playable game. Covers why quick AI fixes pile up, how John Ousterhout’s idea of strategic programming fits AI coding, when throwaway code is fine, and project rules to paste into Claude Code or any AI tool.","headline":"Code Fast, Think Long","image":"https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?q=80&w=1600&auto=format&fit=crop","mainEntityOfPage":{"@type":"WebPage","@id":"https://masrukhabib.github.io/blog/code-fast-think-long/"},"url":"https://masrukhabib.github.io/blog/code-fast-think-long/"}</script>
+<!-- End Jekyll SEO tag -->
+
+  <link type="application/atom+xml" rel="alternate" href="https://masrukhabib.github.io/blog/feed.xml" title="Masruk Habib" />
+  <link rel="alternate" hreflang="en" href="https://masrukhabib.github.io/blog/code-fast-think-long/" />
+  <link rel="alternate" hreflang="bn" href="https://masrukhabib.github.io/bn/blog/code-fast-think-long/" />
+  <link rel="alternate" hreflang="x-default" href="https://masrukhabib.github.io/blog/code-fast-think-long/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b0b0b'/%3E%3Crect x='1' y='1' width='62' height='62' rx='15' fill='none' stroke='%23f5c451' stroke-opacity='.55' stroke-width='2'/%3E%3Ctext x='29' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='800' text-anchor='middle' fill='%23f4f3f1'%3EM%3C/text%3E%3Ccircle cx='47' cy='40' r='4' fill='%23f5c451'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css?v=1798622875" />
+  <link rel="stylesheet" href="/css/blog.css?v=1798622875" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  
+  <header class="nav frame" id="nav">
+    <nav class="nav-inner" aria-label="Main">
+      <a href="/" class="logo"><img src="/assets/portrait.webp" alt="" width="696" height="697"><span>Masruk Habib</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/#about">About</a></li>
+        <li><a href="/#experience">Experience</a></li>
+        <li><a href="/#projects">Projects</a></li>
+        <li><a href="/#research">Research</a></li>
+        <li><a href="/blog/" aria-current="page">Writing</a></li>
+      </ul>
+      <div class="nav-side">
+        <a class="nav-ext" href="https://github.com/MasrukHabib" target="_blank" rel="noopener">GitHub</a>
+        <a class="nav-ext" href="https://www.linkedin.com/in/masruk-habib" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="/#contact">Contact</a>
+        <a href="/assets/cv/Masruk-Habib-Resume.pdf?v=a33d3fdc" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Download CV</a>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Choose language">
+        <span lang="en" aria-current="true">EN</span>
+        <a href="/bn/blog/code-fast-think-long/" lang="bn" hreflang="bn" data-lang="bn">বাংলা</a>
+      </div>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+        <span class="nav-toggle-open"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span>
+        <span class="nav-toggle-close"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+      </button>
+    </nav>
+  </header>
+
+
+  <main id="main" class="frame">
+<article class="article-wrap">
+        <header class="hero hero-article">
+          <div class="hero-copy">
+          <a href="/blog/" class="back-link"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>All posts</a>
+          <p class="post-meta"><span class="tag tag-solid">LLMs</span><span><time datetime="2026-12-30T00:00:00+06:00">DEC 30, 2026</time> · 8 MIN READ<span id="views" data-src="https://masruk.goatcounter.com/counter/%2Fblog%2Fcode-fast-think-long%2F.json" data-from="1" data-one="VIEW" data-many="VIEWS" hidden></span></span></p>
+          <h1 class="article-title">Code Fast, Think Long</h1>
+          <p class="article-lede">One prompt gives you a working app. Four weeks later the same student is charged one price, emailed a second and reported to the owner as a third. This is a short post about tactical and strategic vibe coding, with a small game where you can feel the difference, and rules you can paste into your AI tool.</p>
+          <div class="byline">
+            <img src="/assets/profile.webp" alt="" width="44" height="44">
+            <div><strong>Masruk Habib</strong><small>Computer Engineer · Researcher</small></div>
+            <div class="share">
+              <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fmasrukhabib.github.io%2Fblog%2Fcode-fast-think-long%2F" target="_blank" rel="noopener" aria-label="Share on LinkedIn"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+              <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fmasrukhabib.github.io%2Fblog%2Fcode-fast-think-long%2F&amp;text=Code+Fast%2C+Think+Long" target="_blank" rel="noopener" aria-label="Share on X"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.78zm-1.08 16.18h1.7L7.4 4.73H5.58z"/></svg></a>
+              <button type="button" class="copy-link" aria-label="Copy link"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+            </div>
+          </div>
+          </div>
+          <div class="hero-art has-cover"><img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?q=80&w=1600&auto=format&fit=crop" alt="A hand sketching the screens of an app on paper with a pen" onerror="this.parentNode.classList.remove('has-cover');this.remove()"></div>
+        </header>
+
+        <div class="article-layout">
+          <details class="side toc" id="toc" hidden>
+            <summary>On this page</summary>
+          </details>
+          <div class="prose">
+<p>You type a prompt and the AI writes 200 lines. You run it and it breaks, so you paste the error back, and now it works. You ship it before your tea gets cold.</p>
+
+<p>It feels like a superpower, right up to the day you need to change something.</p>
+
+<p class="callout">The turf in this post is made up. The figures move, and the ones with buttons can be clicked through one step at a time. If you only have two minutes, play the game in section 4.</p>
+
+<h2 id="1-the-turf-with-three-prices">1. The turf with three prices</h2>
+
+<p>Say a friend runs a small football turf in Dhaka and asks you for a booking app. You don’t write any of it by hand. You just keep asking.</p>
+
+<figure class="viz viz-steps" id="fig-turf" data-dur="5000">
+<div class="viz-head"><span class="viz-label">FIG. 1 // ONE PRICE, THREE ANSWERS</span></div>
+<div class="viz-scroll">
+<svg viewBox="0 0 760 312" role="img" aria-labelledby="fig-turf-t fig-turf-d">
+<title id="fig-turf-t">A turf booking app ends up with three prices</title>
+<desc id="fig-turf-d">Four prompts in four weeks. The checkout page charges a student 1,900 taka, the confirmation email says 1,890 and the owner’s report says 1,800.</desc>
+<defs><marker id="fig-turf-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" fill="#f5c451"/></marker></defs>
+<text class="tm ta" x="16" y="24">YOU TYPE</text>
+<rect class="n-acc" x="16" y="40" width="246" height="92" rx="10"/>
+<text class="t" x="32" y="74" data-text="[&quot;Build a booking page&quot;, &quot;Give students&quot;, &quot;Email the customer&quot;, &quot;Show the owner&quot;]">Show the owner</text>
+<text class="t" x="32" y="94" data-text="[&quot;for my turf&quot;, &quot;10% off&quot;, &quot;their price&quot;, &quot;today&#x27;s income&quot;]">today&#x27;s income</text>
+<text class="t2" x="32" y="118">It works the first time.</text>
+<text class="t2" x="16" y="176">Every request gets its own answer.</text>
+<text class="t2" x="16" y="196">Nobody looks at them side by side.</text>
+<text class="tm ta" x="346" y="24">THE APP</text>
+<text class="tm" x="744" y="24" text-anchor="end">STUDENT PAYS</text>
+<rect class="slot-empty" x="346" y="40" width="398" height="76" rx="10"/>
+<g data-on="0+"><rect class="n" x="346" y="40" width="398" height="76" rx="10"/><text class="t" x="364" y="72">Checkout page</text><text class="t2" x="364" y="95" data-text="[&quot;pitch 2,000 + booking fee 100&quot;, &quot;10% off the pitch, then add the fee&quot;, &quot;10% off the pitch, then add the fee&quot;, &quot;10% off the pitch, then add the fee&quot;]">10% off the pitch, then add the fee</text><text class="t" x="726" y="86" text-anchor="end" style="font-size:22px;fill:#e0736d" data-text="[&quot;2,100&quot;, &quot;1,900&quot;, &quot;1,900&quot;, &quot;1,900&quot;]" data-fill="[&quot;#f4f3f1&quot;, &quot;#f4f3f1&quot;, &quot;#f4f3f1&quot;, &quot;#e0736d&quot;]">1,900</text></g>
+<rect class="slot-empty" x="346" y="130" width="398" height="76" rx="10"/>
+<g data-on="2+"><rect class="n" x="346" y="130" width="398" height="76" rx="10"/><text class="t" x="364" y="162">Confirmation email</text><text class="t2" x="364" y="185">adds the fee, then 10% off it all</text><text class="t" x="726" y="176" text-anchor="end" style="font-size:22px;fill:#e0736d" data-fill="[&quot;#f4f3f1&quot;, &quot;#f4f3f1&quot;, &quot;#f4f3f1&quot;, &quot;#e0736d&quot;]">1,890</text></g>
+<rect class="slot-empty" x="346" y="220" width="398" height="76" rx="10"/>
+<g data-on="3"><rect class="n" x="346" y="220" width="398" height="76" rx="10"/><text class="t" x="364" y="252">Owner’s report</text><text class="t2" x="364" y="275">10% off, and forgets the fee</text><text class="t" x="726" y="266" text-anchor="end" style="font-size:22px;fill:#e0736d" data-fill="[&quot;#f4f3f1&quot;, &quot;#f4f3f1&quot;, &quot;#f4f3f1&quot;, &quot;#e0736d&quot;]">1,800</text></g>
+<g data-on="0-1"><path class="flow" d="M266 86 C306 86 306 78 340 78" marker-end="url(#fig-turf-a)"/></g>
+<g data-on="2"><path class="flow" d="M266 86 C306 86 306 168 340 168" marker-end="url(#fig-turf-a)"/></g>
+<g data-on="3"><path class="flow" d="M266 86 C306 86 306 258 340 258" marker-end="url(#fig-turf-a)"/></g>
+</svg>
+</div>
+<div class="viz-ctl" role="group" aria-label="Four weeks of the app"><button type="button" data-go="0" data-note="One prompt and the booking page works. A game costs 2,100 taka with the fee." aria-pressed="false">Day 1</button><button type="button" data-go="1" data-note="Students get 10% off the pitch. The checkout page now says 1,900, which is right." aria-pressed="false">Week 2</button><button type="button" data-go="2" data-note="A new prompt adds the email. The AI writes the discount again and takes 10% off the fee too. It’s only 10 taka out, so nobody notices." aria-pressed="false">Week 3</button><button type="button" data-go="3" data-note="The owner’s report works the price out a third time and forgets the fee. Now the email says 1,890, the student paid 1,900 and the owner sees 1,800." aria-pressed="false">Week 4</button></div>
+<p class="viz-note" aria-live="polite">The owner’s report works the price out a third time and forgets the fee. Now the email says 1,890, the student paid 1,900 and the owner sees 1,800.</p>
+<figcaption>A pitch costs 2,000 taka plus a booking fee of 100. All three screens apply the student discount, each in its own way.</figcaption>
+</figure>
+
+<p>Look at any one of those screens and you won’t find anything wrong with the request behind it. Each prompt got a sensible answer. The trouble is that the app now has three opinions about one price, and you’ll hear about it from an annoyed student and not from an error message.</p>
+
+<h2 id="2-two-ways-to-write-code">2. Two ways to write code</h2>
+
+<p>John Ousterhout, who teaches software design at Stanford, has names for what happened here.</p>
+
+<p><strong>Tactical programming</strong> is about getting the next thing working. You copy a function, add a special case, patch over the part you don’t understand and move on. None of it looks harmful on the day.</p>
+
+<p><strong>Strategic programming</strong> treats working code as the minimum. What you’re really after is a design that’s still easy to change next year, so you keep spending a little extra on clear names, simple boundaries and fixing what’s awkward. How much extra? His lecture notes say 10 to 20 percent, with a question mark after it.</p>
+
+<figure class="viz" id="fig-curves">
+<div class="viz-head"><span class="viz-label">FIG. 2 // THE TWO CURVES</span></div>
+<div class="viz-scroll">
+<svg viewBox="0 0 760 290" role="img" aria-labelledby="fig-curves-t fig-curves-d">
+<title id="fig-curves-t">Tactical work starts faster and strategic work overtakes it</title>
+<desc id="fig-curves-d">A sketch with two lines. The tactical line climbs quickly and then flattens. The strategic line starts slower, keeps climbing and crosses it.</desc>
+<defs><marker id="fig-curves-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" fill="#f5c451"/></marker></defs>
+<line class="grid-strong" x1="60" y1="256" x2="730" y2="256"/><line class="grid-strong" x1="60" y1="24" x2="60" y2="256"/>
+<text class="t2" x="72" y="34">working features</text><text class="t2" x="730" y="278" text-anchor="end">time</text>
+<path class="s2-line a-draw" pathLength="1" d="M60 256 C110 140 230 136 700 122" style="--t:2.2s"/>
+<path class="a-draw" pathLength="1" d="M60 256 C240 212 420 110 700 40" style="--t:2.2s;stroke:#f5c451;stroke-width:2.5;fill:none;stroke-linecap:round"/>
+<line class="guide a-in" x1="409" y1="133" x2="409" y2="256" style="--d:1.9s"/>
+<circle class="visit a-pop" cx="409" cy="132.5" r="7" style="--d:1.8s"/>
+<text class="t2 strong a-in" x="421" y="238" style="--d:2s">this is where it turns</text>
+<text class="t a-in" x="700" y="146" text-anchor="end" style="--d:2.2s;fill:#7fb2ef">tactical</text>
+<text class="t a-in" x="590" y="44" text-anchor="end" style="--d:2.2s;fill:#ffd572">strategic</text>
+<text class="t2 a-in" x="120" y="132" style="--d:0.7s">quick wins</text>
+</svg>
+</div>
+<figcaption>This is a sketch of the idea and not a measurement. Where the lines cross depends on the project.</figcaption>
+</figure>
+
+<p>Tactical work really is faster at the start, which is what makes it so tempting. The bill comes later and in small pieces, so it’s hard to point at the day things went wrong.</p>
+
+<h2 id="3-why-vibe-coding-leans-one-way">3. Why vibe coding leans one way</h2>
+
+<p>Andrej Karpathy came up with the name “vibe coding” in February 2025. He described it as fully giving in to the vibes and forgetting that the code even exists. That’s tactical programming with a much bigger engine, and the engine makes a few old problems worse.</p>
+
+<ul>
+  <li>When “make it work” is the whole request, you may get a check that hides the crash while the bug stays where it was.</li>
+  <li>An assistant that hasn’t seen your whole project will happily write a second date formatter, and then a third.</li>
+  <li>Code arrives faster than you can understand it, so when something breaks you start from zero.</li>
+  <li>The AI reads the code you already have and tends to carry on in the same style. A messy project teaches it to be messy.</li>
+</ul>
+
+<h2 id="4-patch-it-or-plan-it">4. Patch it or plan it</h2>
+
+<p>Now it’s your turn. The turf owner has six requests, and for each one you choose how to do it.</p>
+
+<p>Every request is an hour of work. If you <strong>plan</strong> it, you spend 12 more minutes deciding where the code should live. If you <strong>patch</strong> it, you save those 12 minutes, but you leave a mess behind, and every request after it takes 10 minutes longer because you have to work around it.</p>
+
+<style>
+.vibe-top { min-height: 262px; }
+.vibe-ask small { display: block; font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.04em; color: var(--text-tertiary); }
+.vibe-ask strong { display: block; font-size: 21px; font-weight: 700; line-height: 1.35; letter-spacing: -0.01em; }
+.vibe-pick { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+.vibe-pick button { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; text-align: left; border: 1px solid var(--border-medium); border-radius: var(--r-lg); background: var(--bg-surface); cursor: pointer; transition: border-color var(--dur-fast), background-color var(--dur-fast), transform var(--dur-fast); }
+.vibe-pick button:active { transform: scale(0.98); }
+.vibe-pick [data-do="patch"]:hover { border-color: #3987e5; background: rgba(57, 135, 229, 0.08); }
+.vibe-pick [data-do="plan"]:hover { border-color: var(--accent); background: var(--accent-subtle); }
+.vibe-pick b { font-size: 17px; font-weight: 700; line-height: 1.3; }
+.vibe-pick [data-do="patch"] b, .vibe .v-tag.x { color: #7fb2ef; } .vibe-pick [data-do="plan"] b, .vibe .v-tag.o { color: var(--accent-bright); }
+.vibe-how { flex: 1; margin-bottom: 8px; font-size: 14px; line-height: 1.5; color: #b3b2b0; }
+.vibe-cost { display: grid; grid-template-columns: auto 1fr; gap: 0 12px; padding-top: 8px; border-top: 1px solid var(--border-subtle); font-size: 14px; line-height: 1.6; color: var(--text-primary); font-variant-numeric: tabular-nums; }
+.vibe-cost i { font-style: normal; color: var(--text-tertiary); } .vibe-cost .bad { color: #ef928d; }
+.prose .vibe-say { min-height: 3.3em; margin: 14px 0 0; font-size: 15px; line-height: 1.65; color: var(--text-primary); }
+.vibe-end { outline: none; }
+.vibe-end strong { display: block; font-size: 21px; font-weight: 700; line-height: 1.35; letter-spacing: -0.01em; }
+.prose .vibe-end p { margin-top: 6px; font-size: 15px; line-height: 1.6; }
+.vibe-race { display: grid; grid-template-columns: auto 1fr auto; gap: 14px 14px; align-items: center; margin-top: 16px; font-size: 14px; line-height: 1.3; color: #b3b2b0; }
+.vibe-race i { display: block; height: 28px; width: calc(var(--w) * 1%); border-radius: 4px; background: #5b5a57; }
+.vibe-race b { font-weight: 600; text-align: right; color: var(--text-primary); font-variant-numeric: tabular-nums; }
+.vibe-race .you { color: var(--text-primary); font-weight: 600; } .vibe-race i.you { background: #3d9e5c; }
+.vibe-list { display: grid; gap: 10px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border-subtle); }
+.vibe-row { display: grid; grid-template-columns: 178px 1fr 92px; gap: 4px 12px; align-items: center; font-size: 14px; line-height: 1.35; color: var(--text-primary); }
+.vibe-row { min-height: 42px; } .vibe-row.todo { color: #8c8b89; } .vibe-row.todo .v-tag { display: none; }
+.vibe-row .v-tag { display: block; font-size: 12px; }
+.vibe-row > b { text-align: right; font-weight: 500; font-variant-numeric: tabular-nums; }
+.vibe-bar { display: flex; height: 24px; border-radius: 5px; background: rgba(255, 255, 255, 0.035); overflow: hidden; }
+.vibe-bar i { display: grid; place-items: center; width: 0; overflow: hidden; font-style: normal; font-family: var(--font-mono); font-size: 11px; font-weight: 600; color: #14120b; white-space: nowrap; transition: width 0.45s var(--ease-out); }
+.vibe .v-work { background: #5b5a57; } .vibe .v-plan { background: var(--accent); } .vibe .v-drag { background: #e0736d; }
+.prose .vibe-key { display: flex; flex-wrap: wrap; gap: 2px 18px; margin-top: 14px; padding: 0; list-style: none; }
+.prose .vibe-key li { padding: 0; font-size: 13px; line-height: 1.6; color: #b3b2b0; }
+.prose .vibe-key li::before { content: none; }
+.vibe-key i { display: inline-block; width: 10px; height: 10px; margin-right: 6px; border-radius: 3px; }
+.vibe .viz-ctl { align-items: center; } .vibe .viz-ctl span { margin-right: 4px; font-size: 13px; color: var(--text-tertiary); }
+.vibe-nav { display: flex; flex: none; gap: 6px; } .vibe-nav button:disabled { visibility: hidden; }
+html:not(.js) .vibe { display: none; }
+@media (max-width: 560px) {
+  .vibe-top { min-height: 330px; }
+  .vibe-pick { gap: 8px; } .vibe-pick button { padding: 12px; } .vibe-how, .vibe-cost { font-size: 13px; } .vibe-cost { gap: 0 8px; }
+  .vibe-list { gap: 8px; } .vibe-row { grid-template-columns: 1fr auto; gap: 3px 12px; min-height: 0; } .vibe-row .vibe-bar { grid-column: 1 / -1; order: 3; height: 17px; } .vibe-row .v-tag { display: inline; margin-left: 8px; }
+  .vibe-race { gap: 14px 10px; font-size: 13px; }
+}
+</style>
+<figure class="viz vibe" id="vibe-lab">
+<div class="viz-head"><span class="viz-label">FIG. 3 // PATCH IT OR PLAN IT</span><span class="vibe-nav"><button type="button" class="viz-replay" data-undo>Undo</button><button type="button" class="viz-replay" data-reset>Start again</button></span></div>
+<div class="vibe-top">
+<div class="vibe-play">
+<div class="vibe-ask"><small></small><strong></strong></div>
+<div class="vibe-pick">
+<button type="button" data-do="patch"><b>Patch it</b><span class="vibe-how"></span><span class="vibe-cost"><i>Now</i><span data-now></span><i>Later</i><span data-later></span></span></button>
+<button type="button" data-do="plan"><b>Plan it</b><span class="vibe-how"></span><span class="vibe-cost"><i>Now</i><span data-now></span><i>Later</i><span data-later></span></span></button>
+</div>
+<p class="vibe-say" aria-live="polite"></p>
+</div>
+<div class="vibe-end" tabindex="-1" hidden><strong></strong><p></p><div class="vibe-race"></div></div>
+</div>
+<div class="vibe-list"></div>
+<ul class="vibe-key">
+<li><i class="v-work"></i>the work itself</li>
+<li><i class="v-plan"></i>planning first</li>
+<li><i class="v-drag"></i>dealing with old patches</li>
+</ul>
+<div class="viz-ctl">
+<span>Or just watch</span><button type="button" data-watch="xxxxxx">All patched</button><button type="button" data-watch="oooooo">All planned</button><button type="button" data-watch="ooooxx">Plan four, patch the last two</button>
+</div>
+<figcaption>I made these times up to show the idea. They don't come from a study.</figcaption>
+</figure>
+<script type="application/json" id="vibe-lab-text">
+{
+"asks": [
+["Online booking", "Put everything in one file.", "Decide where bookings and prices will live first."],
+["Student discount", "Write the discount into the checkout page.", "Put the discount in the pricing module."],
+["Pay with bKash", "Paste the payment code into the same page.", "Give payments a module of their own."],
+["Email a receipt", "Work out the price again inside the email.", "Ask the pricing module for the price."],
+["Weekend prices", "Add a special case wherever it's needed.", "Add a weekend rule to the pricing module."],
+["One-week Eid offer", "Write it in by hand and delete it next week.", "Build a proper system for running offers."]
+],
+"count": "The owner's request {n} of {all}", "h": "h", "m": "min",
+"later": "+{t}, spread over the next {left} requests", "laterOne": "+10 min on the last request", "laterNone": "nothing, this is the last one", "laterPlan": "nothing extra",
+"patched": "patched", "planned": "planned",
+"start": "Pick one. The list below will show where the time went.",
+"saidPatch": "You saved 12 minutes, but the next request now takes {d} minutes longer.",
+"saidPlan": "You spent 12 minutes more, and the next request won't be any slower for it.",
+"saidPlanOld": "You spent 12 minutes more and left no new mess. Your old patches still add {d} minutes to the next request.",
+"end": "You took {t}", "you": "You", "allPatch": "All patched", "allPlan": "All planned",
+"endPatch": "You were ahead for the first three requests. Then the old patches caught up, and 50 minutes of the last request went on working around them.",
+"endPlan": "Every request took the same time, first to last. There's still a little to gain, so see what happens if you patch the last two.",
+"endBest": "You can't do it faster than this. Hardly anything came after those last patches, so you hardly had to pay for them.",
+"endWin": "That's {t} quicker than planning everything. Late patches are cheap, because little comes after them.",
+"endLose": "That's {t} slower than planning everything. Early patches cost the most, because every later request pays for them.",
+"endSame": "Planning everything would have taken exactly as long."
+}
+</script>
+<script defer src="/js/vibe-lab.js?v=1798622875"></script>
+
+
+<p>If you patch all six, it takes 8 hours 30 minutes. If you plan all six, it takes 7 hours 12 minutes. The odd thing is that patching was ahead for the first three requests, which is about when most of us decide it’s working.</p>
+
+<p>Now watch the last one, where you plan four and patch two. It takes 6 hours 58 minutes and beats both. A patch only costs you when there’s more to build after it. The Eid offer comes last and gets deleted in a week, so patching it is the right call.</p>
+
+<h2 id="5-keep-the-speed-and-the-decisions">5. Keep the speed and the decisions</h2>
+
+<p>You don’t have to slow down to typing speed again. The AI can go on writing the code while you hold on to the decisions, and the most useful decision is usually where a thing should live.</p>
+
+<figure class="viz viz-steps" id="fig-module" data-dur="4600">
+<div class="viz-head"><span class="viz-label">FIG. 4 // GIVE THE PRICE ONE HOME</span></div>
+<div class="viz-scroll">
+<svg viewBox="0 0 760 296" role="img" aria-labelledby="fig-module-t fig-module-d">
+<title id="fig-module-t">Three screens ask one pricing module</title>
+<desc id="fig-module-d">At first each screen works out its own price. Then all three ask one pricing module, and a change to the discount is made once.</desc>
+<defs><marker id="fig-module-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" fill="#f5c451"/></marker></defs>
+<text class="tm ta" x="16" y="24">THE SCREENS</text>
+<text class="tm ta" x="480" y="24">WHO KNOWS THE PRICE</text>
+<rect class="n" x="16" y="40" width="330" height="70" rx="10"/><text class="t" x="34" y="69">Checkout page</text>
+<text class="t2" x="34" y="91" data-text="[&quot;10% off the pitch, then add the fee&quot;, &quot;asks the pricing module&quot;, &quot;asks the pricing module&quot;]">asks the pricing module</text>
+<text class="t" x="328" y="83" text-anchor="end" style="font-size:20px;fill:#7cc896" data-text="[&quot;1,900&quot;, &quot;1,900&quot;, &quot;1,800&quot;]" data-fill="[&quot;#e0736d&quot;, &quot;#7cc896&quot;, &quot;#7cc896&quot;]">1,800</text>
+<g data-on="1+"><path class="flow" d="M476 161 C410 161 414 75 352 75" marker-end="url(#fig-module-a)"/></g>
+<rect class="n" x="16" y="126" width="330" height="70" rx="10"/><text class="t" x="34" y="155">Confirmation email</text>
+<text class="t2" x="34" y="177" data-text="[&quot;adds the fee, then 10% off it all&quot;, &quot;asks the pricing module&quot;, &quot;asks the pricing module&quot;]">asks the pricing module</text>
+<text class="t" x="328" y="169" text-anchor="end" style="font-size:20px;fill:#7cc896" data-text="[&quot;1,890&quot;, &quot;1,900&quot;, &quot;1,800&quot;]" data-fill="[&quot;#e0736d&quot;, &quot;#7cc896&quot;, &quot;#7cc896&quot;]">1,800</text>
+<g data-on="1+"><path class="flow" d="M476 161 C410 161 414 161 352 161" marker-end="url(#fig-module-a)"/></g>
+<rect class="n" x="16" y="212" width="330" height="70" rx="10"/><text class="t" x="34" y="241">Owner’s report</text>
+<text class="t2" x="34" y="263" data-text="[&quot;10% off, and forgets the fee&quot;, &quot;asks the pricing module&quot;, &quot;asks the pricing module&quot;]">asks the pricing module</text>
+<text class="t" x="328" y="255" text-anchor="end" style="font-size:20px;fill:#7cc896" data-text="[&quot;1,800&quot;, &quot;1,900&quot;, &quot;1,800&quot;]" data-fill="[&quot;#e0736d&quot;, &quot;#7cc896&quot;, &quot;#7cc896&quot;]">1,800</text>
+<g data-on="1+"><path class="flow" d="M476 161 C410 161 414 247 352 247" marker-end="url(#fig-module-a)"/></g>
+<g data-on="0"><rect class="untrusted" x="480" y="86" width="264" height="150" rx="12"/><text class="t" x="500" y="152">Nobody in particular</text><text class="t2" x="500" y="176">Every screen has its own version.</text></g>
+<g data-on="1+"><rect class="n-acc" x="480" y="86" width="264" height="150" rx="12"/><text class="t big" x="500" y="118">Pricing module</text><text class="t2" x="500" y="144">pitch 2,000</text><text class="t2 strong" x="500" y="168" data-text="[&quot;student discount 10%&quot;, &quot;student discount 10%&quot;, &quot;student discount 15%&quot;]" data-fill="[&quot;#f4f3f1&quot;, &quot;#f4f3f1&quot;, &quot;#ffd572&quot;]">student discount 15%</text><text class="t2" x="500" y="192">booking fee 100, never discounted</text><text class="t2" x="500" y="220" data-text="[&quot;&quot;, &quot;every screen now agrees&quot;, &quot;one line changed in one file&quot;]">one line changed in one file</text></g>
+</svg>
+</div>
+<div class="viz-ctl" role="group" aria-label="From three copies to one module"><button type="button" data-go="0" data-note="Each screen carries its own copy of the rule. To change the discount you have to find all three." aria-pressed="false">Three copies</button><button type="button" data-go="1" data-note="The rule moves into one place and the screens only ask for the answer. All three say 1,900." aria-pressed="false">One module</button><button type="button" data-go="2" data-note="The owner wants 15% off. You change one line and every screen says 1,800." aria-pressed="false">Change it</button></div>
+<p class="viz-note" aria-live="polite">The owner wants 15% off. You change one line and every screen says 1,800.</p>
+<figcaption>The screens don’t know how the price is worked out, and they don’t need to.</figcaption>
+</figure>
+
+<p>The prompt that gets you there is barely longer than the lazy one.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Before   Add discounts.
+
+After    Add discounts inside the pricing module, so no other file
+         calculates a price. Show me the plan first.
+</code></pre></div></div>
+
+<p>A few habits do most of the work.</p>
+
+<ol class="steps">
+  <li><strong>Decide the parts before you prompt.</strong> Know what the main modules are and what each one keeps to itself.</li>
+  <li><strong>Ask for small changes.</strong> If you can read a diff, you can also say no to it.</li>
+  <li><strong>Read what you ship.</strong> When you can’t explain a piece, ask the AI to explain it, and then ask for a simpler version.</li>
+  <li><strong>Ask for tests, then read those too.</strong> A test should check what the app is meant to do. Some only repeat what the code already does.</li>
+  <li><strong>Tidy up while it’s fresh.</strong> Once a feature works, ask where the logic is repeated and what could go.</li>
+</ol>
+
+<h2 id="6-when-pure-vibes-are-fine">6. When pure vibes are fine</h2>
+
+<p>A weekend prototype, a script you’ll run once, a demo you’ll delete on Monday. Patch away. Karpathy himself said the style was “not too bad for throwaway weekend projects”, and the Eid offer in the game says the same.</p>
+
+<p>What you have to watch for is the prototype that never gets thrown away. It gets one real user, then ten, and nobody remembers deciding that it was the product now.</p>
+
+<h2 id="7-if-youre-building-something-to-keep">7. If you’re building something to keep</h2>
+
+<p>A product is never finished. People ask for changes and plans move, so how safely you can build version ten matters more than how fast you built version one.</p>
+
+<p>Your competitors have the same AI tools, which means speed alone won’t set you apart for long. A codebase you can still change might. Clean code also gives the AI less to guess about, so the care you put in comes back as better answers.</p>
+
+<p>And when a payment goes wrong, no customer will accept that the AI wrote that part.</p>
+
+<div class="key-idea">
+  <span class="key-label">In plain words</span>
+  <p>AI made writing code cheap. Living with bad code costs the same as it always did.</p>
+</div>
+
+<h2 id="8-rules-you-can-paste">8. Rules you can paste</h2>
+
+<p>Put this in your AI tool’s project instructions, so it’s there in every session. In Claude Code that’s the <code class="language-plaintext highlighter-rouge">CLAUDE.md</code> file.</p>
+
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Before writing code, say whether this task is tactical (a throwaway
+experiment) or strategic (part of the product). If you are not sure, ask me.
+
+For strategic work
+<span class="p">-</span> Show me a short plan first.
+<span class="p">-</span> Reuse the code we already have.
+<span class="p">-</span> Keep each change small enough to review.
+<span class="p">-</span> Fix the root cause and add tests.
+<span class="p">-</span> Tell me about any shortcut you took.
+
+For tactical work
+<span class="p">-</span> Move fast.
+<span class="p">-</span> Keep it separate from the product code.
+<span class="p">-</span> Label it as temporary.
+</code></pre></div></div>
+
+<h2 id="final-thoughts">Final thoughts</h2>
+
+<p>Let the assistant be the fast one. It’s very good at that, and you’d lose the race anyway. Your half of the job is to know where the price lives.</p>
+
+<p>Before you accept the next change, ask yourself whether you’d be happy to build on it a month from now. If the answer is no, you’ve just found your next prompt.</p>
+
+<h2 id="references">References</h2>
+
+<ul>
+  <li>Ousterhout, J. (2021). <em>A Philosophy of Software Design</em>, 2nd edition. <a href="https://web.stanford.edu/~ouster/cgi-bin/book.php">web.stanford.edu</a></li>
+  <li>Ousterhout, J. (2018). <em>Working Isn’t Good Enough.</em> CS 190 lecture notes, Stanford. <a href="https://web.stanford.edu/~ouster/cgi-bin/cs190-winter18/lecture.php?topic=working">web.stanford.edu</a></li>
+  <li>Karpathy, A. (2025). The post that named vibe coding. <a href="https://x.com/karpathy/status/1886192184808149383">x.com</a></li>
+  <li>Willison, S. (2025). <em>Not all AI-assisted programming is vibe coding (but vibe coding rocks).</em> <a href="https://simonwillison.net/2025/Mar/19/vibe-coding/">simonwillison.net</a></li>
+</ul>
+
+          </div>
+          <aside class="side side-posts" aria-labelledby="side-posts-title">
+            <h2 id="side-posts-title">More posts</h2>
+            <a href="/blog/prompt-injection-explained/">Nobody Hacked the AI. They Just Asked It Nicely.</a>
+            <a href="/blog/edge-ai-and-tinyml-explained/">Edge AI and TinyML, Explained: How a Neural Network Fits on a Chip With 256 KB of Memory</a>
+            <a href="/blog/model-context-protocol-explained/">The Model Context Protocol, Explained: How AI Apps Plug Into Tools and Data</a>
+            <a href="/blog/graph-neural-networks-explained/">Graph Neural Networks, Explained: How a Node Learns from Its Neighbours</a>
+            <a href="/blog/evaluating-rag-without-a-lab/">Evaluating RAG Without a Lab: A Harness That Catches Regressions</a>
+            <a href="/blog/supervised-fine-tuning-llms/">Supervised Fine-Tuning of LLMs: From the Loss Function to LoRA</a>
+          </aside>
+        </div>
+
+        <footer class="article-foot">
+          <ul class="tag-list"><li>Vibe Coding</li><li>Software Design</li><li>AI Coding</li><li>Claude Code</li><li>Clean Code</li></ul>
+          <nav class="post-nav" aria-label="More posts">
+            <a href="/blog/prompt-injection-explained/" class="post-nav-prev"><small>PREVIOUS</small><strong>Nobody Hacked the AI. They Just Asked It Nicely.</strong></a>
+          </nav>
+        </footer>
+    </article>
+    <section class="section band">
+      <div class="section-head">
+        <h2 class="section-title">More posts</h2>
+        <a href="/blog/" class="btn">All posts<svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </div>
+      <div class="post-grid">
+        <a href="/blog/edge-ai-and-tinyml-explained/" class="post-card" data-cat="Machine Learning">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1592659762303-90081d34b277?q=80&w=1600&auto=format&fit=crop" alt="A dark circuit board with gold contact pads around an empty chip footprint: a small square waiting for a tiny processor" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">Machine Learning</span><span><time datetime="2026-12-03T00:00:00+06:00">DEC 3, 2026</time> · 42 MIN READ</span></p>
+          <h3>Edge AI and TinyML, Explained: How a Neural Network Fits on a Chip With 256 KB of Memory</h3>
+        </a>
+
+        <a href="/blog/model-context-protocol-explained/" class="post-card" data-cat="LLMs">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=1600&auto=format&fit=crop" alt="Blue and grey network cables plugged into numbered ports on a patch panel: one standard socket for every connection" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">LLMs</span><span><time datetime="2026-11-29T00:00:00+06:00">NOV 29, 2026</time> · 38 MIN READ</span></p>
+          <h3>The Model Context Protocol, Explained: How AI Apps Plug Into Tools and Data</h3>
+        </a>
+
+        <a href="/blog/graph-neural-networks-explained/" class="post-card" data-cat="Machine Learning">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1600&auto=format&fit=crop" alt="Earth at night seen from orbit, city lights strung together across a continent like the nodes and edges of a network" loading="lazy" onerror="this.parentNode.classList.add('img-dead')"></div>
+          <p class="post-meta"><span class="tag">Machine Learning</span><span><time datetime="2026-11-28T00:00:00+06:00">NOV 28, 2026</time> · 33 MIN READ</span></p>
+          <h3>Graph Neural Networks, Explained: How a Node Learns from Its Neighbours</h3>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  
+  <footer class="footer frame">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <strong>Masruk Habib</strong>
+        <p>Computer engineer and entrepreneur in Dhaka. Turning data into decisions, and models into impact.</p>
+        <span class="status">Open to collaborations</span>
+      </div>
+      <div class="footer-col">
+        <h2>Navigate</h2>
+        <ul>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#experience">Experience</a></li>
+          <li><a href="/#projects">Projects</a></li>
+          <li><a href="/#research">Research</a></li>
+          <li><a href="/#skills">Skills</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>More</h2>
+        <ul>
+          <li><a href="/blog/">Writing</a></li>
+          <li><a href="/assets/cv/Masruk-Habib-Resume.pdf?v=a33d3fdc" target="_blank" rel="noopener">Download CV</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Elsewhere</h2>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/masruk-habib" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://x.com/masruk_habib" target="_blank" rel="noopener">X</a></li>
+          <li><a href="https://github.com/MasrukHabib" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://scholar.google.com/citations?user=9EaXFYcAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://public.tableau.com/app/profile/masruk.habib" target="_blank" rel="noopener">Tableau Public</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> Masruk Habib</p>
+      <p>Dhaka, Bangladesh</p>
+    </div>
+  </footer>
+
+
+  <script src="/js/main.js?v=1798622875"></script>
+  <script src="/js/blog.js?v=1798622875"></script>
+  <script data-goatcounter="https://masruk.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
