@@ -1,0 +1,107 @@
+/* ============================================================
+   Homepage motion. Loads after style.css and changes nothing in it.
+   motion.js adds .m to an element to hide it and .in to play it, so
+   if the script fails, everything below the hero is simply visible.
+   ============================================================ */
+@property --lit { syntax: "<number>"; inherits: true; initial-value: 0; }
+
+/* screen only, so a printed page never misses a section that has not been scrolled to */
+@media screen and (prefers-reduced-motion: no-preference) {
+  @keyframes m-rise { from { opacity: 0; transform: translateY(22px); } }
+  @keyframes m-fade { from { opacity: 0; } }
+  @keyframes m-line { from { transform: scaleX(0); } }
+
+  /* == hero == */
+  .hero-home .w { display: inline-block; clip-path: inset(-0.1em -0.1em -0.2em); }
+  .hero-home .w > span { display: inline-block; animation: m-word 0.7s var(--ease-out) calc(var(--i) * 55ms) backwards; }
+  .hero-home :is(.eyebrow, .hero-lead, .hero-actions, .hero-stats) { animation: m-rise 0.7s var(--ease-out) var(--d, 0s) backwards; }
+  .hero-home .hero-lead { --d: 0.4s; }
+  .hero-home .hero-actions { --d: 0.52s; }
+  .hero-home .hero-stats { --d: 0.64s; }
+  .hero-home .hero-stats .eyebrow { animation: none; }
+  .hero-home .hero-art > img { animation: m-portrait 1s var(--ease-out) 0.1s backwards; }
+  .hero-home .hero-art:has(.is-on) > img { animation: m-portrait 1s var(--ease-out) 0.1s backwards, say-talk 0.36s ease-in-out 0.45s 4; }
+  @keyframes m-word { from { transform: translateY(115%); } }
+  @keyframes m-portrait { from { opacity: 0; transform: translateY(56px); } }
+
+  /* == squares == */
+  .hero-art > .sq { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+  .sq i { position: absolute; width: 10px; height: 10px; background: #c9f7f1; opacity: 0; animation: m-square 3.6s ease-in-out infinite; }
+  .sq i.near { animation: m-near 0.9s ease-out; }
+  @keyframes m-square { 50% { opacity: 0.42; } }
+  @keyframes m-near { from { opacity: 0.6; } }
+
+  /* == nav == */
+  .nav-links { position: relative; }
+  .nav-links.has-pill a { position: relative; z-index: 1; }
+  .nav-links.has-pill a.active { background: none; }
+  .nav-pill {
+    position: absolute; left: 0; top: 0; z-index: 0; width: var(--w, 0); height: 100%; border-radius: 7px;
+    background: rgba(255, 255, 255, 0.1); transform: translateX(var(--x, 0)); opacity: 0; pointer-events: none;
+    transition: transform 0.35s var(--ease-out), width 0.35s var(--ease-out), opacity 0.2s;
+  }
+  .nav-pill.on { opacity: 1; }
+  @media (max-width: 1040px) { .nav-pill { display: none; } .nav-links.has-pill a.active { background: rgba(255, 255, 255, 0.1); } }
+
+  /* == lines == */
+  .m-up:not(.in) { opacity: 0; }
+  .m-up.in { animation: m-rise 0.6s var(--ease-out) calc(var(--i, 0) * 70ms) backwards; }
+  .tile.in .ic > * { stroke-dasharray: 1; animation: m-draw 0.9s ease-in-out 0.2s backwards; }
+  .job.m, .pubs li.m { position: relative; border-top-color: transparent; }
+  :is(.job, .pubs li).m::before { content: ""; position: absolute; inset: -1px 0 auto; height: 1px; background: var(--border-subtle); transform-origin: left; }
+  :is(.job, .pubs li).m:not(.in)::before { transform: scaleX(0); }
+  :is(.job, .pubs li).m.in::before { animation: m-line 0.9s var(--ease-out) backwards; }
+  .job.m:not(.in) :is(div, li) { opacity: 0; }
+  .job.in > div { animation: m-rise 0.6s var(--ease-out) 0.1s backwards; }
+  .job.in li { animation: m-rise 0.6s var(--ease-out) calc(0.2s + var(--i) * 80ms) backwards; }
+  @keyframes m-draw { from { stroke-dashoffset: 1; } }
+
+  /* == grid == */
+  .grid {
+    border-color: transparent; transition: --lit 0.35s;
+    background: radial-gradient(circle 340px at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--accent) calc(var(--lit) * 100%), transparent), transparent) border-box, #1e1e1e border-box;
+  }
+  .grid.lit { --lit: 1; }
+  .cell.m:not(.in) > * { opacity: 0; }
+  .cell.in > * { animation: m-rise 0.6s var(--ease-out) calc(var(--i) * 70ms) backwards; }
+
+  /* == demos == */
+  .demo.m:not(.in) > * { opacity: 0; }
+  .demo.in > * { animation: m-pop 0.45s var(--ease-out) var(--d, 0s) backwards; }
+  .demo.in .ask { --d: 0.5s; transform-origin: right bottom; }
+  .demo.in .reply { --d: 1.1s; position: relative; transform-origin: left bottom; }
+  .demo.in .reply > .say { animation: m-fade 0.3s 2.2s backwards; }
+  .demo .dots { position: absolute; left: 14px; top: 50%; display: flex; gap: 5px; margin-top: -4px; opacity: 0; animation: m-dots 1.1s 1.1s; }
+  .demo .dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); animation: say-dot 0.9s ease-in-out calc(var(--i) * 0.15s) infinite; }
+  .demo.in .task { --d: calc(0.4s + var(--i) * 0.22s); }
+  .demo.in .late em { animation: m-late 0.5s ease-in-out 1.5s 2; }
+  @keyframes m-pop { from { opacity: 0; transform: translateY(10px) scale(0.94); } }
+  @keyframes m-dots { 0%, 90% { opacity: 1; } }
+  @keyframes m-late { 50% { opacity: 0.25; } }
+
+  /* == papers == */
+  .pubs li.m:not(.in) > a { opacity: 0; }
+  .pubs li.in > a { animation: m-rise 0.6s var(--ease-out) calc(var(--i) * 80ms) backwards; }
+  .pub-main { transition: transform 0.3s var(--ease-out); }
+  .pub .tag { transition: color var(--dur-fast), border-color var(--dur-fast); }
+  .pub-doi .ic { transition: transform 0.3s var(--ease-out); }
+  a.pub:hover .pub-main { transform: translateX(8px); }
+  a.pub:hover .tag { color: var(--accent); border-color: var(--border-accent); }
+  a.pub:hover .pub-doi .ic { transform: translate(2px, -2px); }
+
+  /* == skills == */
+  .chips.m:not(.in) li { opacity: 0; }
+  .chips.in li { animation: m-pop 0.4s var(--ease-out) calc(0.15s + var(--i) * 45ms) backwards; }
+
+  /* == cards == */
+  .post-card.m:not(.in) { opacity: 0; }
+  .post-card.in { animation: m-fade 0.4s calc(var(--i) * 90ms) backwards; }
+  .post-card.in .post-media { animation: m-open 0.8s var(--ease-out) calc(var(--i) * 90ms) backwards; }
+  .post-media img { transition: filter var(--dur-base), transform 0.6s var(--ease-out); }
+  .post-card:hover .post-media img { transform: scale(1.05); }
+  .btn { transition: background-color var(--dur-fast), border-color var(--dur-fast), transform var(--dur-fast); }
+  .btn:active { transform: scale(0.97); }
+  .btn .ic { transition: transform var(--dur-fast); }
+  .btn:hover .ic { transform: translateX(3px); }
+  @keyframes m-open { from { clip-path: inset(0 0 100% 0 round 10px); } to { clip-path: inset(0 round 10px); } }
+}
